@@ -427,7 +427,6 @@
     const inSku = el("input", { value: w.sku, maxlength: "60" });
     const inPrice = el("input", { type: "number", min: "0", step: "0.01", inputmode: "decimal", value: w.price == null ? "" : String(w.price), placeholder: "boş = «Qiymət üçün soruşun»" });
     const inDesc = el("textarea", { maxlength: "4000" }); inDesc.value = w.description || "";
-    const inUrl = el("input", { type: "url", value: w.officialUrl || "", placeholder: "https://..." });
     const err = el("div", { class: "msg err" });
     const imgBox = el("div", { class: "imgs" });
     const fileIn = el("input", { type: "file", accept: "image/*", multiple: true, hidden: true });
@@ -459,7 +458,7 @@
       const sku = inSku.value.trim();
       const dup = draft.products.find((x) => x.id !== w.id && x.name.trim().toLowerCase() === name.toLowerCase() && (x.sku || "") === sku);
       if (dup && !confirm("Eyni ad və kodlu məhsul artıq var. Yenə də saxlansın?")) return;
-      Object.assign(w, { name, sku, category: catSel.value, price: pv === "" ? null : Math.round(+pv * 100) / 100, description: inDesc.value.trim(), officialUrl: inUrl.value.trim() });
+      Object.assign(w, { name, sku, category: catSel.value, price: pv === "" ? null : Math.round(+pv * 100) / 100, description: inDesc.value.trim() });
       if (isNew) draft.products.unshift(w); else draft.products[draft.products.findIndex((x) => x.id === w.id)] = w;
       closeModal(); renderList(); updateBar();
     }
@@ -469,7 +468,6 @@
       el("div", { class: "two" }, field("Kod (SKU)", inSku), field("Kateqoriya", catSel)),
       field("Qiymət (₼)", inPrice),
       field("Təsvir (istəyə bağlı)", inDesc),
-      field("Rəsmi səhifə linki (istəyə bağlı)", inUrl),
       el("label", { class: "l" }, "Şəkillər"), imgBox, fileIn,
       el("div", { class: "hint" }, "Şəkillər avtomatik kiçildilir. İlk şəkil kartda görünür."),
       err,

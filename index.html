@@ -415,7 +415,6 @@ footer{padding:24px 6%;border-top:1px solid #282e39;color:#7e8999;font-size:13px
       el("div", { class: "sku" }, p.sku ? "Kod: " + p.sku : ""),
       hasPrice(p) ? el("div", { class: "price" }, money(p.price)) : el("div", { class: "price ask" }, "Qiymət üçün soruşun"),
       p.description ? el("div", { class: "desc" }, p.description) : null,
-      p.officialUrl ? el("a", { class: "off", href: p.officialUrl, target: "_blank", rel: "noopener noreferrer" }, "UNITEK rəsmi səhifəsində bax ↗") : null,
       el("div", { class: "mrow" },
         el("div", { class: "add-slot", "data-slot": p.id }, addControl(p.id)),
         el("button", { class: "icon-btn", type: "button", title: "Linki kopyala", "aria-label": "Linki kopyala",
