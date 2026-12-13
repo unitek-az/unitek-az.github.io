@@ -3,136 +3,247 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex,nofollow">
 <title>UNITEK | Admin</title>
 <style>
   *{box-sizing:border-box}
-  body{margin:0;min-height:100vh;background:#090b10;color:#f6f7fa;font-family:"Segoe UI",Arial,sans-serif}
-  header{padding:24px 6%;background:linear-gradient(120deg,#151923,#08090d);border-bottom:1px solid #292e39;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
-  header b{font-size:26px;letter-spacing:3px}
-  header span{color:#ed4054;font-size:11px;letter-spacing:3px}
-  header a{margin-left:auto;color:#9ba4b3;font-size:13px;text-decoration:none}
-  header a:hover{color:#fff}
-  main{max-width:620px;margin:0 auto;padding:32px 16px 60px}
+  body{margin:0;min-height:100vh;background:#090b10;color:#f6f7fa;font-family:"Segoe UI",Arial,sans-serif;line-height:1.4}
+  button{font:inherit;color:inherit;cursor:pointer}
+  [hidden]{display:none!important}
+  header{position:sticky;top:0;z-index:20;padding:14px 5%;background:linear-gradient(120deg,#151923,#08090d);border-bottom:1px solid #292e39;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  header b{font-size:24px;letter-spacing:3px}
+  header span.t{color:#ed4054;font-size:11px;letter-spacing:3px}
+  header .sp{margin-left:auto;display:flex;gap:14px;align-items:center}
+  header a,header .lnk{color:#9ba4b3;font-size:13px;text-decoration:none;background:none;border:0;padding:0}
+  header a:hover,header .lnk:hover{color:#fff}
+  main{max-width:1000px;margin:0 auto;padding:22px 14px 120px}
+  .narrow{max-width:620px}
   .panel{background:linear-gradient(150deg,#191e29,#10131a);border:1px solid #282e3b;border-radius:17px;padding:22px;box-shadow:0 8px 25px #0005}
   h1{font-size:22px;margin:0 0 6px}
-  p.sub{color:#9ba4b3;margin:0 0 22px;font-size:14px;line-height:1.5}
-  label{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#f05a6b;margin:18px 0 8px}
-  input,textarea{width:100%;background:#0d1016;border:1px solid #343b49;border-radius:10px;color:#f6f7fa;padding:12px 14px;font:15px "Segoe UI",Arial,sans-serif}
-  textarea{min-height:130px;resize:vertical;line-height:1.5}
-  input:focus,textarea:focus{outline:none;border-color:#e34b5b}
+  p.sub{color:#9ba4b3;margin:0 0 20px;font-size:14px;line-height:1.5}
+  label.l{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#f05a6b;margin:16px 0 7px}
+  input,textarea,select{width:100%;background:#0d1016;border:1px solid #343b49;border-radius:10px;color:#f6f7fa;padding:11px 13px;font:15px "Segoe UI",Arial,sans-serif}
+  textarea{min-height:110px;resize:vertical;line-height:1.5}
+  input:focus,textarea:focus,select:focus{outline:none;border-color:#e34b5b}
   .hint{color:#8792a3;font-size:12.5px;margin-top:6px;line-height:1.5}
-  .hint a{color:#dfe4ec}
+  .btn{border:1px solid #343b49;background:#171c26;border-radius:10px;padding:10px 15px;font-weight:650;font-size:14px}
+  .btn:hover{border-color:#e34b5b}
+  .btn.red{background:#b51f31;border-color:#e34b5b;color:#fff}
+  .btn.red:hover{background:#cf2438}
+  .btn.sm{padding:6px 11px;font-size:13px}
+  .btn.danger:hover{background:#7d2630}
+  .btn:disabled{opacity:.55;cursor:default}
+  .full{width:100%;padding:14px;font-size:15px;margin-top:22px}
+  .msg{margin-top:12px;font-size:14px;min-height:20px;line-height:1.5}
+  .msg.ok{color:#5fd38d}.msg.err{color:#ff7b89}
+  .row{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px;flex-wrap:wrap}
+  .link{background:none;border:0;color:#9ba4b3;font-size:13px;padding:0;text-decoration:underline}
+  .link:hover{color:#fff}
+
+  .tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+  .tab{border:1px solid #343b49;background:#171c26;border-radius:30px;padding:9px 16px;font-weight:650;font-size:14px}
+  .tab.on{background:#b51f31;border-color:#e34b5b}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+  .bar input{flex:1;min-width:180px;width:auto}
+  .bar select{width:auto;min-width:160px}
+  .count{color:#8792a3;font-size:13px;margin:0 0 8px}
+
+  .item{display:grid;grid-template-columns:56px 1fr 120px auto;gap:12px;align-items:center;padding:10px 12px;border:1px solid #232938;border-radius:13px;background:#12161e;margin-bottom:8px}
+  .item.chg{border-color:#b51f31}
+  .item .th{width:56px;height:56px;border-radius:9px;background:#f5f6f8;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#b51f31;font-size:9px;font-weight:800;text-align:center}
+  .item .th img{width:100%;height:100%;object-fit:contain;padding:3px}
+  .item .nm{font-size:14px;font-weight:600;overflow-wrap:anywhere}
+  .item .mt{font-size:12px;color:#8792a3;margin-top:2px}
+  .item .pr{position:relative}
+  .item .pr input{padding:9px 28px 9px 11px;text-align:right;font-weight:700}
+  .item .pr::after{content:"₼";position:absolute;right:11px;top:50%;transform:translateY(-50%);color:#8792a3;pointer-events:none}
+  .item .ac{display:flex;gap:6px}
+  .empty{text-align:center;color:#9ba4b3;padding:40px 10px}
+
+  .savebar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 5%;background:#0b0e13f2;border-top:1px solid #292e39;display:flex;gap:12px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+  .savebar .info{margin-right:auto;font-size:14px;color:#c7ceda;min-width:200px;flex:1}
+  .savebar .info.err{color:#ff7b89}.savebar .info.ok{color:#5fd38d}
+  .savebar .btn.red{padding:12px 22px}
+
+  .veil{position:fixed;inset:0;z-index:50;background:#000b;display:flex;overflow:auto}
+  .modal{margin:auto;width:min(720px,calc(100% - 20px));background:#0f1218;border:1px solid #282e3b;border-radius:18px;padding:20px 22px 22px}
+  .modal h2{margin:0 0 4px;font-size:20px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .imgs{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+  .im{position:relative;width:92px}
+  .im .box{width:92px;height:92px;border-radius:10px;background:#f5f6f8;overflow:hidden}
+  .im .box img{width:100%;height:100%;object-fit:contain;padding:4px}
+  .im.first .box{outline:2px solid #e34b5b}
+  .im .x{position:absolute;top:-7px;right:-7px;width:24px;height:24px;border-radius:50%;border:0;background:#b51f31;color:#fff;font-size:13px;line-height:1}
+  .im .mk{display:block;width:100%;margin-top:5px;font-size:11px;padding:4px;border:1px solid #343b49;border-radius:7px;background:#171c26}
+  .im .mk:hover{border-color:#e34b5b}
+  .im .badge{font-size:11px;color:#e34b5b;text-align:center;margin-top:5px;font-weight:700}
+  .add{width:92px;height:92px;border:2px dashed #343b49;border-radius:10px;background:none;color:#9ba4b3;font-size:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+  .add:hover{border-color:#e34b5b;color:#fff}
+  .add b{font-size:26px;line-height:1}
+
+  .cat{display:flex;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #1d2230}
+  .cat input{flex:1}
+  .cat .n{color:#8792a3;font-size:12px;min-width:70px;text-align:right}
   .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-  .chip{border:1px solid #343b49;background:#171c26;color:#dfe4ec;border-radius:30px;padding:6px 11px;font:600 12px "Segoe UI",Arial;cursor:pointer}
+  .chip{border:1px solid #343b49;background:#171c26;color:#dfe4ec;border-radius:30px;padding:6px 11px;font-size:12px;font-weight:600}
   .chip:hover{background:#b51f31;border-color:#e34b5b}
   .preview{white-space:pre-wrap;background:#0b3d24;border:1px solid #1fa85d55;border-radius:12px 12px 12px 4px;padding:12px 14px;font-size:14px;line-height:1.5;color:#e9f7ef}
-  button.primary{margin-top:24px;width:100%;border:0;border-radius:11px;padding:14px;background:#b51f31;color:#fff;font:700 15px "Segoe UI",Arial;cursor:pointer}
-  button.primary:hover{background:#cf2438}
-  button.primary:disabled{opacity:.6;cursor:wait}
-  .msg{margin-top:14px;font-size:14px;min-height:20px;line-height:1.5}
-  .msg.ok{color:#5fd38d}.msg.err{color:#ff7b89}
-  .row{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px;flex-wrap:wrap}
-  .link{background:none;border:0;color:#9ba4b3;font:13px "Segoe UI",Arial;cursor:pointer;padding:0}
-  .link:hover{color:#fff}
-  [hidden]{display:none!important}
+
+  @media (max-width:640px){
+    .item{grid-template-columns:48px 1fr;grid-template-areas:"th nm" "pr ac"}
+    .item .th{grid-area:th;width:48px;height:48px}
+    .item>div:nth-child(2){grid-area:nm}
+    .item .pr{grid-area:pr}
+    .item .ac{grid-area:ac;justify-content:flex-end}
+    .two{grid-template-columns:1fr}
+  }
 </style>
 </head>
 <body>
-<header><b>UNITEK</b><span>ADMIN PANEL</span><a href="./">← Sayta qayıt</a></header>
-<main>
-  <p class="sub" id="loading">Yüklənir...</p>
+<header><b>UNITEK</b><span class="t">ADMIN PANEL</span>
+  <div class="sp"><a href="./">← Sayta bax</a><button class="lnk" id="logout" type="button" hidden>Çıxış</button></div>
+</header>
 
-  <!-- İlk quraşdırma: GitHub açarı admin şifrəsi ilə şifrələnib repoda saxlanılır -->
-  <section class="panel" id="setup" hidden>
+<main class="narrow" id="loading"><p class="sub">Yüklənir...</p></main>
+
+<main class="narrow" id="setup" hidden>
+  <section class="panel">
     <h1>İlk quraşdırma</h1>
-    <p class="sub">Admin paneli ayarları GitHub-a yazır. Bunun üçün bir dəfə GitHub açarını (token) daxil edin və admin şifrəsi seçin. Açar şifrə ilə qorunaraq saxlanılır, sonra yalnız şifrə lazım olacaq.</p>
+    <p class="sub">Admin paneli dəyişiklikləri GitHub-a yazır. Bunun üçün bir dəfə GitHub açarını (token) daxil edin və admin şifrəsi seçin. Açar şifrə ilə qorunaraq saxlanılır, sonra yalnız şifrə lazım olacaq.</p>
     <form id="setupForm">
-      <label for="token">GitHub token</label>
-      <input id="token" type="password" autocomplete="off" placeholder="github_pat_..." required>
-      <div class="hint">Yalnız bu repoya <b>Contents: Read and write</b> icazəsi olan fine-grained token.</div>
-      <label for="newPw">Admin şifrəsi</label>
-      <input id="newPw" type="password" autocomplete="new-password" minlength="10" required>
+      <label class="l" for="token">GitHub token</label>
+      <input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_...">
+      <div class="hint">Yalnız bu repoya <b>Contents: Read and write</b> icazəsi olan token.</div>
+      <label class="l" for="newPw">Admin şifrəsi</label>
+      <input id="newPw" type="password" autocomplete="new-password">
       <div class="hint">Ən azı 10 simvol. Uzun və təxmin edilməsi çətin olsun.</div>
-      <label for="newPw2">Şifrəni təkrarlayın</label>
-      <input id="newPw2" type="password" autocomplete="new-password" minlength="10" required>
-      <button class="primary" type="submit" id="setupBtn">Quraşdır</button>
+      <label class="l" for="newPw2">Şifrə təkrar</label>
+      <input id="newPw2" type="password" autocomplete="new-password">
+      <button class="btn red full" id="setupBtn" type="submit">Yadda saxla və daxil ol</button>
       <div class="msg" id="setupMsg"></div>
-      <div class="row" id="setupBack" hidden><button type="button" class="link" id="toLogin">← Girişə qayıt</button></div>
-    </form>
-  </section>
-
-  <section class="panel" id="login" hidden>
-    <h1>Giriş</h1>
-    <p class="sub">WhatsApp nömrəsini və mesajı dəyişmək üçün admin şifrəsini daxil edin.</p>
-    <form id="loginForm">
-      <label for="pw">Şifrə</label>
-      <input id="pw" type="password" autocomplete="current-password" required>
-      <button class="primary" type="submit" id="loginBtn">Daxil ol</button>
-      <div class="msg" id="loginMsg"></div>
-      <div class="row"><button type="button" class="link" id="toSetup">Token-in vaxtı bitib? Yenilə</button></div>
-    </form>
-  </section>
-
-  <section class="panel" id="editor" hidden>
-    <h1>WhatsApp ayarları</h1>
-    <p class="sub">Müştəri məhsulun altındakı <b>WhatsApp</b> düyməsini basanda bu nömrəyə, aşağıdakı mesajla yazacaq.</p>
-    <form id="saveForm">
-      <label for="phone">WhatsApp nömrəsi</label>
-      <input id="phone" inputmode="tel" placeholder="994501234567">
-      <div class="hint">Ölkə kodu ilə, boşluqsuz və "+" olmadan: məsələn <b>994501234567</b>. Boş qalsa, müştəri kimə göndərəcəyini özü seçir.</div>
-
-      <label for="message">Mesaj</label>
-      <textarea id="message"></textarea>
-      <div class="hint">Bu sözlər avtomatik məhsulun məlumatı ilə əvəz olunur:</div>
-      <div class="chips">
-        <button type="button" class="chip" data-v="{ad}">{ad} məhsulun adı</button>
-        <button type="button" class="chip" data-v="{kod}">{kod} məhsul kodu</button>
-        <button type="button" class="chip" data-v="{qiymet}">{qiymet} qiymət</button>
-        <button type="button" class="chip" data-v="{link}">{link} məhsulun linki</button>
-      </div>
-
-      <label>Nümunə</label>
-      <div class="preview" id="preview"></div>
-
-      <button class="primary" type="submit" id="saveBtn">Yadda saxla</button>
-      <div class="msg" id="saveMsg"></div>
-      <div class="row">
-        <button type="button" class="link" id="test">WhatsApp-da yoxla ↗</button>
-        <button type="button" class="link" id="logout">Çıxış</button>
-      </div>
+      <div class="row" id="setupBack" hidden><button type="button" class="link" id="backToLogin">← Şifrə ilə giriş</button></div>
     </form>
   </section>
 </main>
+
+<main class="narrow" id="login" hidden>
+  <section class="panel">
+    <h1>Admin girişi</h1>
+    <p class="sub">Məhsulları, qiymətləri və sifariş ayarlarını idarə etmək üçün şifrəni daxil edin.</p>
+    <form id="loginForm">
+      <label class="l" for="pw">Şifrə</label>
+      <input id="pw" type="password" autocomplete="current-password">
+      <button class="btn red full" id="loginBtn" type="submit">Daxil ol</button>
+      <div class="msg" id="loginMsg"></div>
+      <div class="row"><button type="button" class="link" id="toSetup">Token-i və ya şifrəni yenilə</button></div>
+    </form>
+  </section>
+</main>
+
+<main id="editor" hidden>
+  <div class="tabs">
+    <button class="tab on" data-tab="products" type="button">Məhsullar</button>
+    <button class="tab" data-tab="cats" type="button">Kateqoriyalar</button>
+    <button class="tab" data-tab="settings" type="button">Sifariş ayarları</button>
+  </div>
+
+  <section id="tab-products">
+    <div class="bar">
+      <input id="fq" type="search" placeholder="Axtar: ad və ya kod..." autocomplete="off">
+      <select id="fcat"></select>
+      <button class="btn red" id="addProduct" type="button">+ Yeni məhsul</button>
+    </div>
+    <p class="count" id="count"></p>
+    <div id="list"></div>
+  </section>
+
+  <section id="tab-cats" hidden>
+    <div class="panel">
+      <h1>Kateqoriyalar</h1>
+      <p class="sub">Adı dəyişsəniz, həmin kateqoriyadakı bütün məhsullar avtomatik yenilənir. Boş olmayan kateqoriyanı silmək olmur. Sıra saytdakı düymələrin sırasıdır.</p>
+      <div id="catList"></div>
+      <div class="row"><input id="newCat" placeholder="Yeni kateqoriya adı" style="flex:1"><button class="btn red" id="addCat" type="button">Əlavə et</button></div>
+    </div>
+  </section>
+
+  <section id="tab-settings" hidden>
+    <div class="panel narrow" style="margin:0 auto">
+      <h1>Sifariş ayarları</h1>
+      <p class="sub">Müştəri səbəti göndərəndə WhatsApp bu nömrəyə, aşağıdakı mətnlə açılır.</p>
+      <label class="l" for="phone">WhatsApp nömrəsi</label>
+      <input id="phone" inputmode="numeric" placeholder="994501234567" autocomplete="off">
+      <div class="hint">Ölkə kodu ilə, boşluqsuz və "+" olmadan. Məsələn: <b>994501234567</b></div>
+      <label class="l" for="message">Mesaj şablonu</label>
+      <textarea id="message"></textarea>
+      <div class="hint">Bu sözlər avtomatik doldurulur:</div>
+      <div class="chips" id="chips">
+        <button type="button" class="chip" data-v="{firma}">{firma} – firma adı</button>
+        <button type="button" class="chip" data-v="{mehsullar}">{mehsullar} – siyahı</button>
+        <button type="button" class="chip" data-v="{cemi}">{cemi} – cəmi</button>
+      </div>
+      <label class="l">Nümunə</label>
+      <div class="preview" id="preview"></div>
+      <div class="row"><a class="link" id="waTest" target="_blank" rel="noopener">WhatsApp-da sına ↗</a></div>
+    </div>
+  </section>
+</main>
+
+<div class="savebar" id="savebar" hidden>
+  <div class="info" id="saveInfo"></div>
+  <button class="btn" id="discard" type="button">Ləğv et</button>
+  <button class="btn red" id="save" type="button">Yadda saxla</button>
+</div>
+
+<div class="veil" id="veil" hidden>
+  <div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+</div>
+
 <script>
 (() => {
+  "use strict";
   const OWNER = "unitek-az", REPO = "unitek-az.github.io", BRANCH = "main";
-  const KEY_PATH = "extra/admin-key.json", SETTINGS_PATH = "extra/settings.json";
-  const ITERATIONS = 310000;
+  const KEY_PATH = "extra/admin-key.json", PRODUCTS_PATH = "data/products.json", SETTINGS_PATH = "data/settings.json";
+  const ITERATIONS = 310000, MAX_SIDE = 900, JPEG_Q = 0.82;
+  const DEFAULT_MSG = "Salam! Mən {firma} şirkətindən yazıram. Aşağıdakı məhsulları sifariş etmək istəyirəm:\n\n{mehsullar}\n\nCəmi: {cemi}";
   const $ = (id) => document.getElementById(id);
-  const SAMPLE = {
-    "{ad}": "Cat 8 Ethernet Cable – 5M",
-    "{kod}": "C18149AGY03",
-    "{qiymet}": "12.00 ₼",
-    "{link}": "https://www.unitek-products.com/products/cat-8-ethernet-cable",
-  };
-  let token = "", settingsSha = null, keyFile = null;
-
-  // ---- köməkçilər
   const enc = new TextEncoder(), dec = new TextDecoder();
-  const toB64 = (bytes) => { let s = ""; bytes.forEach((b) => (s += String.fromCharCode(b))); return btoa(s); };
-  const fromB64 = (b64) => Uint8Array.from(atob(b64.replace(/\s/g, "")), (c) => c.charCodeAt(0));
-  const say = (el, text, ok) => { el.textContent = text; el.className = "msg " + (ok ? "ok" : "err"); };
-  const show = (id) => ["loading", "setup", "login", "editor"].forEach((s) => ($(s).hidden = s !== id));
-  const fill = (t) => t.replace(/\{ad\}|\{kod\}|\{qiymet\}|\{link\}/g, (m) => SAMPLE[m]);
-  const preview = () => { $("preview").textContent = fill($("message").value); };
 
+  let token = "", keyFile = null;
+  let base = null;         // GitHub-dakı vəziyyət
+  let draft = null;        // redaktə olunan nüsxə
+  let pending = new Map(); // yeni şəkillər: yol -> {b64, url}
+
+  // ---------- köməkçilər
+  const toB64 = (bytes) => { let s = ""; const C = 0x8000; for (let i = 0; i < bytes.length; i += C) s += String.fromCharCode.apply(null, bytes.subarray(i, i + C)); return btoa(s); };
+  const fromB64 = (b) => Uint8Array.from(atob(b.replace(/\s/g, "")), (c) => c.charCodeAt(0));
+  const clone = (x) => JSON.parse(JSON.stringify(x));
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const fold = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/ə/g, "e");
+  const rid = () => Math.random().toString(36).slice(2, 7);
+  const raw = (path) => "https://raw.githubusercontent.com/" + OWNER + "/" + REPO + "/" + BRANCH + "/" + path;
+  function say(el, text, ok) { el.textContent = text; el.className = "msg " + (ok ? "ok" : "err"); }
+  function show(id) { ["loading", "setup", "login", "editor"].forEach((s) => ($(s).hidden = s !== id)); $("savebar").hidden = id !== "editor"; $("logout").hidden = id !== "editor"; }
+  function el(tag, props, ...kids) {
+    const n = document.createElement(tag);
+    if (props) for (const [k, v] of Object.entries(props)) {
+      if (k === "class") n.className = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+      else if (v !== false && v != null) n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const kid of kids.flat()) if (kid != null) n.append(kid.nodeType ? kid : document.createTextNode(kid));
+    return n;
+  }
+  // şəkil yüklənməsə raw.githubusercontent-dən cəhd et (yeni yadda saxlanmış, sayt hələ yenilənməyib)
+  function withFallback(im, path) {
+    im.addEventListener("error", () => { if (!im.dataset.raw) { im.dataset.raw = "1"; im.src = raw(path); } });
+    return im;
+  }
+
+  // ---------- şifrələmə (token şifrə ilə qorunur)
   async function deriveKey(password, salt) {
-    const base = await crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveKey"]);
-    return crypto.subtle.deriveKey(
-      { name: "PBKDF2", hash: "SHA-256", salt, iterations: ITERATIONS },
-      base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]
-    );
+    const k = await crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey({ name: "PBKDF2", hash: "SHA-256", salt, iterations: ITERATIONS }, k, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
   }
   async function encryptToken(tok, password) {
     const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
@@ -142,132 +253,360 @@
   }
   async function decryptToken(file, password) {
     const key = await deriveKey(password, fromB64(file.salt));
-    const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: fromB64(file.iv) }, key, fromB64(file.data));
-    return dec.decode(plain);
+    return dec.decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: fromB64(file.iv) }, key, fromB64(file.data)));
   }
 
-  async function gh(path, opts = {}, tok = token) {
-    const r = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${path}`, {
+  // ---------- GitHub API
+  async function api(path, opts = {}, tok = token) {
+    const method = opts.method || "GET";
+    const r = await fetch("https://api.github.com/repos/" + OWNER + "/" + REPO + "/" + path, {
       ...opts,
       headers: { Accept: "application/vnd.github+json", Authorization: "Bearer " + tok, ...(opts.headers || {}) },
       cache: "no-store",
     });
-    if (r.status === 401) throw new Error("GitHub token etibarsızdır və ya vaxtı bitib. \"Yenilə\" ilə yeni token daxil edin.");
-    if (r.status === 403) throw new Error("Token-in bu repoya yazmaq icazəsi yoxdur (Contents: Read and write lazımdır).");
-    if (r.status === 404 && opts.method !== "PUT") return null;
+    if (r.status === 401) throw new Error("GitHub token etibarsızdır və ya vaxtı bitib. Girişdə «Token-i və ya şifrəni yenilə» ilə yeni token daxil edin.");
+    if (r.status === 403 || r.status === 429) throw new Error("GitHub icazə vermədi (token-də Contents: Read and write lazımdır) və ya limitə çatıldı. Bir az sonra yenidən cəhd edin.");
+    if (r.status === 404 && method === "GET") return null;
+    if (r.status === 409 || r.status === 422) { const e = new Error("conflict"); e.conflict = true; throw e; }
     if (!r.ok) throw new Error("GitHub xətası (" + r.status + ")");
-    return r.json();
+    return r.status === 204 ? null : r.json();
   }
-  const readFile = async (path, tok) => {
-    const f = await gh(path + "?ref=" + BRANCH, {}, tok);
+  const post = (p, body) => api(p, { method: "POST", body: JSON.stringify(body) });
+  async function getText(path, tok) {
+    const f = await api("contents/" + path + "?ref=" + BRANCH, {}, tok);
     return f && { sha: f.sha, text: dec.decode(fromB64(f.content)) };
-  };
-  const writeFile = (path, text, sha, message, tok) =>
-    gh(path, {
-      method: "PUT",
-      body: JSON.stringify({ message, content: toB64(enc.encode(text)), branch: BRANCH, ...(sha ? { sha } : {}) }),
-    }, tok);
+  }
 
-  // ---- başlanğıc
+  // ---------- giriş
   async function start() {
     try {
       const r = await fetch(new URL(KEY_PATH, document.baseURI).href + "?t=" + Date.now(), { cache: "no-store" });
       keyFile = r.ok ? await r.json() : null;
     } catch { keyFile = null; }
-    if (keyFile) { show("login"); $("pw").focus(); }
-    else { show("setup"); }
+    $("setupBack").hidden = !keyFile;
+    if (keyFile) { show("login"); $("pw").focus(); } else show("setup");
   }
+  $("toSetup").addEventListener("click", () => { $("setupBack").hidden = false; show("setup"); });
+  $("backToLogin").addEventListener("click", () => show("login"));
 
   $("setupForm").addEventListener("submit", async (e) => {
     e.preventDefault();
     const tok = $("token").value.trim(), pw = $("newPw").value;
+    if (!tok) return say($("setupMsg"), "Token daxil edin.", false);
     if (pw !== $("newPw2").value) return say($("setupMsg"), "Şifrələr eyni deyil.", false);
     if (pw.length < 10) return say($("setupMsg"), "Şifrə ən azı 10 simvol olmalıdır.", false);
-    $("setupBtn").disabled = true;
-    say($("setupMsg"), "Yoxlanılır...", true);
+    $("setupBtn").disabled = true; say($("setupMsg"), "Yoxlanılır...", true);
     try {
-      const old = await readFile(KEY_PATH, tok); // həm token-i yoxlayır, həm köhnə faylın sha-sını verir
+      const old = await getText(KEY_PATH, tok);
       const file = await encryptToken(tok, pw);
-      await writeFile(KEY_PATH, JSON.stringify(file, null, 2) + "\n", old && old.sha, "Admin açarı yeniləndi", tok);
-      keyFile = file;
-      token = tok;
+      await api("contents/" + KEY_PATH, { method: "PUT", body: JSON.stringify({
+        message: "Admin açarı yeniləndi", content: toB64(enc.encode(JSON.stringify(file, null, 2) + "\n")), branch: BRANCH, ...(old ? { sha: old.sha } : {}) }) }, tok);
+      keyFile = file; token = tok;
       $("token").value = $("newPw").value = $("newPw2").value = "";
       await openEditor();
-      say($("saveMsg"), "Quraşdırma tamamlandı. Növbəti dəfə yalnız şifrə lazım olacaq.", true);
-    } catch (err) {
-      say($("setupMsg"), err.message, false);
-    } finally {
-      $("setupBtn").disabled = false;
-    }
+    } catch (err) { say($("setupMsg"), err.message, false); }
+    finally { $("setupBtn").disabled = false; }
   });
 
   $("loginForm").addEventListener("submit", async (e) => {
     e.preventDefault();
-    $("loginBtn").disabled = true;
-    say($("loginMsg"), "Yoxlanılır...", true);
+    $("loginBtn").disabled = true; say($("loginMsg"), "Yoxlanılır...", true);
     try {
       try { token = await decryptToken(keyFile, $("pw").value); }
       catch { throw new Error("Şifrə yanlışdır."); }
       $("pw").value = "";
       await openEditor();
-    } catch (err) {
-      token = "";
-      say($("loginMsg"), err.message, false);
-    } finally {
-      $("loginBtn").disabled = false;
-    }
+    } catch (err) { token = ""; show("login"); say($("loginMsg"), err.message, false); }
+    finally { $("loginBtn").disabled = false; }
   });
 
+  $("logout").addEventListener("click", () => {
+    if (dirty() && !confirm("Yadda saxlanmamış dəyişikliklər var. Çıxılsın?")) return;
+    token = ""; draft = base = null; pending.clear(); show("login"); say($("loginMsg"), "", true);
+  });
+
+  // ---------- məlumatı yüklə
   async function openEditor() {
-    const f = await readFile(SETTINGS_PATH);
-    const s = f ? JSON.parse(f.text) : {};
-    settingsSha = f && f.sha;
-    $("phone").value = s.phone || "";
-    $("message").value = s.message || "";
-    preview();
+    show("loading");
+    const [p, s] = await Promise.all([getText(PRODUCTS_PATH), getText(SETTINGS_PATH)]);
+    if (!p) throw new Error("data/products.json tapılmadı.");
+    const pj = JSON.parse(p.text);
+    let sj = {}; try { sj = s ? JSON.parse(s.text) : {}; } catch {}
+    base = {
+      products: pj.products || [],
+      categories: pj.categories || [...new Set((pj.products || []).map((x) => x.category).filter(Boolean))],
+      settings: { phone: sj.phone || "", message: sj.message || DEFAULT_MSG },
+      sha: p.sha,
+    };
+    draft = clone({ products: base.products, categories: base.categories, settings: base.settings });
+    pending = new Map();
+    buildFilter(); renderList(); renderCats(); fillSettings(); updateBar();
     show("editor");
   }
 
-  $("saveForm").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const phone = $("phone").value.replace(/\D/g, ""), message = $("message").value.trim();
-    if (phone && (phone.length < 9 || phone.length > 15)) return say($("saveMsg"), "Nömrə düzgün deyil.", false);
-    if (!message) return say($("saveMsg"), "Mesaj boş ola bilməz.", false);
-    $("saveBtn").disabled = true;
-    say($("saveMsg"), "Yadda saxlanılır...", true);
-    try {
-      const text = JSON.stringify({ phone, message }, null, 2) + "\n";
-      const res = await writeFile(SETTINGS_PATH, text, settingsSha, "WhatsApp ayarları yeniləndi");
-      settingsSha = res.content.sha;
-      $("phone").value = phone;
-      say($("saveMsg"), "Yadda saxlandı. Saytda 1-2 dəqiqəyə görünəcək.", true);
-    } catch (err) {
-      say($("saveMsg"), err.message, false);
-    } finally {
-      $("saveBtn").disabled = false;
+  // ---------- dəyişiklik izləmə
+  const dirty = () => !!base && !!draft && (!same(draft.products, base.products) || !same(draft.categories, base.categories) || !same(draft.settings, base.settings));
+  function changedIds() {
+    const old = new Map(base.products.map((p) => [p.id, p]));
+    const set = new Set();
+    for (const p of draft.products) if (!old.has(p.id) || !same(p, old.get(p.id))) set.add(p.id);
+    return set;
+  }
+  function updateBar(msg, cls) {
+    const info = $("saveInfo"), n = dirty();
+    if (msg) { info.textContent = msg; info.className = "info " + (cls || ""); }
+    else {
+      const ch = changedIds().size, del = base.products.filter((p) => !draft.products.some((d) => d.id === p.id)).length;
+      info.className = "info";
+      info.textContent = n ? "Yadda saxlanmamış dəyişikliklər var" + (ch || del ? " (" + ch + " dəyişib" + (del ? ", " + del + " silinib" : "") + ")" : "") : "Bütün dəyişikliklər yadda saxlanılıb.";
     }
+    $("save").disabled = !n; $("discard").disabled = !n;
+  }
+  window.addEventListener("beforeunload", (e) => { if (dirty()) { e.preventDefault(); e.returnValue = ""; } });
+
+  // ---------- məhsul siyahısı
+  const imgSrc = (path) => { const p = pending.get(path); return p ? p.url : new URL(path, document.baseURI).href; };
+  function thumb(p) {
+    const first = (p.images || [])[0];
+    const box = el("div", { class: "th" });
+    if (!first) { box.textContent = "ŞƏKİL YOXDUR"; return box; }
+    box.append(withFallback(el("img", { src: imgSrc(first), alt: "", loading: "lazy" }), first));
+    return box;
+  }
+  function buildFilter() {
+    const cur = $("fcat").value;
+    $("fcat").replaceChildren(el("option", { value: "" }, "Bütün kateqoriyalar"), ...draft.categories.map((c) => el("option", { value: c }, c)));
+    if (draft.categories.includes(cur)) $("fcat").value = cur;
+  }
+  function renderList() {
+    const q = fold($("fq").value).trim(), cat = $("fcat").value, chg = changedIds();
+    const rank = new Map(draft.categories.map((c, i) => [c, i]));
+    const list = draft.products.filter((p) => (!cat || p.category === cat) && (!q || fold(p.name + " " + p.sku).includes(q)))
+      .map((p, i) => ({ p, i })).sort((a, b) => ((rank.get(a.p.category) ?? 99) - (rank.get(b.p.category) ?? 99)) || a.i - b.i).map((x) => x.p);
+    $("count").textContent = list.length + " məhsul" + (draft.products.length !== list.length ? " (cəmi " + draft.products.length + ")" : "") +
+      " · qiyməti olmayan: " + draft.products.filter((p) => p.price == null).length;
+    $("list").replaceChildren(...(list.length ? list.map((p) => {
+      const price = el("input", { type: "number", min: "0", step: "0.01", inputmode: "decimal", placeholder: "—", "aria-label": "Qiymət", value: p.price == null ? "" : String(p.price) });
+      const row = el("div", { class: "item" + (chg.has(p.id) ? " chg" : "") },
+        thumb(p),
+        el("div", null, el("div", { class: "nm" }, p.name), el("div", { class: "mt" }, (p.sku || "kod yoxdur") + " · " + (p.category || "kateqoriyasız"))),
+        el("div", { class: "pr" }, price),
+        el("div", { class: "ac" },
+          el("button", { class: "btn sm", type: "button", onclick: () => editProduct(p.id) }, "Redaktə"),
+          el("button", { class: "btn sm danger", type: "button", onclick: () => removeProduct(p.id) }, "Sil")));
+      price.addEventListener("input", () => {
+        const v = price.value.trim().replace(",", ".");
+        p.price = v === "" || isNaN(+v) || +v < 0 ? null : Math.round(+v * 100) / 100;
+        row.classList.toggle("chg", changedIds().has(p.id)); updateBar();
+      });
+      return row;
+    }) : [el("div", { class: "empty" }, "Heç nə tapılmadı.")]));
+  }
+  let qT; $("fq").addEventListener("input", () => { clearTimeout(qT); qT = setTimeout(renderList, 120); });
+  $("fcat").addEventListener("change", renderList);
+
+  function removeProduct(id) {
+    const p = draft.products.find((x) => x.id === id); if (!p) return;
+    if (!confirm("«" + p.name + "» silinsin?\n\nYadda saxlamayana qədər saytdan getmir, «Ləğv et» ilə qaytara bilərsiniz.")) return;
+    draft.products = draft.products.filter((x) => x.id !== id); renderList(); updateBar();
+  }
+
+  // ---------- məhsul formu
+  const emptyProduct = () => ({ id: "p" + Date.now().toString(36) + rid().slice(0, 2), sku: "", name: "", category: draft.categories[0] || "", price: null, images: [], description: "", officialUrl: "" });
+  function closeModal() { $("veil").hidden = true; document.body.style.overflow = ""; }
+  function editProduct(id) {
+    const isNew = !id;
+    const src = isNew ? emptyProduct() : draft.products.find((x) => x.id === id);
+    if (!src) return;
+    const w = clone(src);
+    const field = (label, node) => el("div", null, el("label", { class: "l" }, label), node);
+    const catSel = el("select"); draft.categories.forEach((c) => catSel.append(el("option", { value: c }, c)));
+    if (w.category && !draft.categories.includes(w.category)) catSel.append(el("option", { value: w.category }, w.category));
+    catSel.value = w.category;
+    const inName = el("input", { value: w.name, maxlength: "200" });
+    const inSku = el("input", { value: w.sku, maxlength: "60" });
+    const inPrice = el("input", { type: "number", min: "0", step: "0.01", inputmode: "decimal", value: w.price == null ? "" : String(w.price), placeholder: "boş = «Qiymət üçün soruşun»" });
+    const inDesc = el("textarea", { maxlength: "4000" }); inDesc.value = w.description || "";
+    const inUrl = el("input", { type: "url", value: w.officialUrl || "", placeholder: "https://..." });
+    const err = el("div", { class: "msg err" });
+    const imgBox = el("div", { class: "imgs" });
+    const fileIn = el("input", { type: "file", accept: "image/*", multiple: true, hidden: true });
+
+    function drawImgs() {
+      imgBox.replaceChildren(...w.images.map((path, i) =>
+        el("div", { class: "im" + (i === 0 ? " first" : "") },
+          el("div", { class: "box" }, withFallback(el("img", { src: imgSrc(path), alt: "" }), path)),
+          el("button", { class: "x", type: "button", "aria-label": "Şəkli sil", onclick: () => { w.images.splice(i, 1); drawImgs(); } }, "✕"),
+          i === 0 ? el("div", { class: "badge" }, "Əsas şəkil")
+                  : el("button", { class: "mk", type: "button", onclick: () => { w.images.unshift(w.images.splice(i, 1)[0]); drawImgs(); } }, "Əsas et"))),
+        el("button", { class: "add", type: "button", onclick: () => fileIn.click() }, el("b", null, "+"), "Şəkil əlavə et"));
+    }
+    fileIn.addEventListener("change", async () => {
+      err.textContent = "";
+      for (const file of Array.from(fileIn.files)) {
+        if (!file.type.startsWith("image/")) { err.textContent = "Yalnız şəkil faylları seçin."; continue; }
+        try { const r = await shrink(file); const path = "data/img/" + w.id + "-" + rid() + ".jpg"; pending.set(path, r); w.images.push(path); }
+        catch { err.textContent = "«" + file.name + "» şəkli oxunmadı."; }
+      }
+      fileIn.value = ""; drawImgs();
+    });
+
+    function submit() {
+      const name = inName.value.trim();
+      if (!name) { err.textContent = "Məhsulun adı boş ola bilməz."; inName.focus(); return; }
+      const pv = inPrice.value.trim().replace(",", ".");
+      if (pv !== "" && (isNaN(+pv) || +pv < 0)) { err.textContent = "Qiymət düzgün deyil."; inPrice.focus(); return; }
+      const sku = inSku.value.trim();
+      const dup = draft.products.find((x) => x.id !== w.id && x.name.trim().toLowerCase() === name.toLowerCase() && (x.sku || "") === sku);
+      if (dup && !confirm("Eyni ad və kodlu məhsul artıq var. Yenə də saxlansın?")) return;
+      Object.assign(w, { name, sku, category: catSel.value, price: pv === "" ? null : Math.round(+pv * 100) / 100, description: inDesc.value.trim(), officialUrl: inUrl.value.trim() });
+      if (isNew) draft.products.unshift(w); else draft.products[draft.products.findIndex((x) => x.id === w.id)] = w;
+      closeModal(); renderList(); updateBar();
+    }
+    $("modal").replaceChildren(
+      el("h2", null, isNew ? "Yeni məhsul" : "Məhsulu redaktə et"),
+      field("Ad", inName),
+      el("div", { class: "two" }, field("Kod (SKU)", inSku), field("Kateqoriya", catSel)),
+      field("Qiymət (₼)", inPrice),
+      field("Təsvir (istəyə bağlı)", inDesc),
+      field("Rəsmi səhifə linki (istəyə bağlı)", inUrl),
+      el("label", { class: "l" }, "Şəkillər"), imgBox, fileIn,
+      el("div", { class: "hint" }, "Şəkillər avtomatik kiçildilir. İlk şəkil kartda görünür."),
+      err,
+      el("div", { class: "row" },
+        el("button", { class: "btn", type: "button", onclick: closeModal }, "Bağla"),
+        el("button", { class: "btn red", type: "button", onclick: submit }, isNew ? "Əlavə et" : "Tətbiq et")));
+    drawImgs();
+    $("veil").hidden = false; document.body.style.overflow = "hidden"; inName.focus();
+  }
+  $("veil").addEventListener("click", (ev) => { if (ev.target === $("veil")) closeModal(); });
+  $("addProduct").addEventListener("click", () => editProduct(null));
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("veil").hidden) closeModal(); });
+
+  // şəkli kiçilt (canvas) → JPEG
+  function shrink(file) {
+    return new Promise((resolve, reject) => {
+      const url = URL.createObjectURL(file), img = new Image();
+      img.onload = () => {
+        try {
+          const w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, MAX_SIDE / Math.max(w, h));
+          const c = document.createElement("canvas"); c.width = Math.max(1, Math.round(w * k)); c.height = Math.max(1, Math.round(h * k));
+          const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+          const out = c.toDataURL("image/jpeg", JPEG_Q);
+          resolve({ url: out, b64: out.split(",")[1] });
+        } catch (e) { reject(e); } finally { URL.revokeObjectURL(url); }
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); reject(new Error("img")); };
+      img.src = url;
+    });
+  }
+
+  // ---------- kateqoriyalar
+  function renderCats() {
+    const count = (c) => draft.products.filter((p) => p.category === c).length;
+    $("catList").replaceChildren(...draft.categories.map((c, i) => {
+      const inp = el("input", { value: c, maxlength: "60", "aria-label": "Kateqoriya adı" });
+      inp.addEventListener("change", () => {
+        const v = inp.value.trim();
+        if (!v || (v !== c && draft.categories.includes(v))) { inp.value = c; return; }
+        draft.products.forEach((p) => { if (p.category === c) p.category = v; });
+        draft.categories[i] = v; buildFilter(); renderCats(); renderList(); updateBar();
+      });
+      const mv = (d) => { const j = i + d; if (j < 0 || j >= draft.categories.length) return; [draft.categories[i], draft.categories[j]] = [draft.categories[j], draft.categories[i]]; buildFilter(); renderCats(); renderList(); updateBar(); };
+      return el("div", { class: "cat" }, inp, el("span", { class: "n" }, count(c) + " məhsul"),
+        el("button", { class: "btn sm", type: "button", "aria-label": "Yuxarı", onclick: () => mv(-1) }, "↑"),
+        el("button", { class: "btn sm", type: "button", "aria-label": "Aşağı", onclick: () => mv(1) }, "↓"),
+        el("button", { class: "btn sm danger", type: "button", onclick: () => {
+          if (count(c)) return alert("Bu kateqoriyada " + count(c) + " məhsul var. Əvvəlcə onları başqa kateqoriyaya keçirin və ya silin.");
+          if (!confirm("«" + c + "» kateqoriyası silinsin?")) return;
+          draft.categories.splice(i, 1); buildFilter(); renderCats(); updateBar();
+        } }, "Sil"));
+    }));
+  }
+  $("addCat").addEventListener("click", () => {
+    const v = $("newCat").value.trim();
+    if (!v) return;
+    if (draft.categories.includes(v)) return alert("Bu kateqoriya artıq var.");
+    draft.categories.push(v); $("newCat").value = ""; buildFilter(); renderCats(); updateBar();
   });
 
-  $("message").addEventListener("input", preview);
-  document.querySelectorAll(".chip").forEach((c) =>
-    c.addEventListener("click", () => {
-      const ta = $("message"), v = c.dataset.v;
-      const a = ta.selectionStart ?? ta.value.length, b = ta.selectionEnd ?? a;
-      ta.value = ta.value.slice(0, a) + v + ta.value.slice(b);
-      ta.focus();
-      ta.selectionStart = ta.selectionEnd = a + v.length;
-      preview();
-    })
-  );
-  $("test").addEventListener("click", () => {
-    const phone = $("phone").value.replace(/\D/g, "");
-    window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(fill($("message").value)), "_blank", "noopener");
+  // ---------- sifariş ayarları
+  const SAMPLE = { "{firma}": "Alfa MMC", "{mehsullar}": "1. Cat 8 Ethernet Cable – 5M (C18149AGY03) × 2 = 24.00 ₼\n2. 10-in-1 Individual Switches Hub (H1315B01) × 1 = 25.00 ₼", "{cemi}": "49.00 ₼" };
+  function fillSettings() { $("phone").value = draft.settings.phone; $("message").value = draft.settings.message; previewMsg(); }
+  function previewMsg() {
+    $("preview").textContent = $("message").value.replace(/\{firma\}|\{mehsullar\}|\{cemi\}/g, (m) => SAMPLE[m]);
+    const ph = $("phone").value.replace(/\D/g, "");
+    $("waTest").href = ph ? "https://wa.me/" + ph + "?text=" + encodeURIComponent($("preview").textContent) : "#";
+  }
+  $("phone").addEventListener("input", () => { draft.settings.phone = $("phone").value.replace(/\D/g, ""); previewMsg(); updateBar(); });
+  $("message").addEventListener("input", () => { draft.settings.message = $("message").value; previewMsg(); updateBar(); });
+  $("chips").addEventListener("click", (e) => {
+    const v = e.target.dataset && e.target.dataset.v; if (!v) return;
+    const t = $("message");
+    t.setRangeText(v, t.selectionStart, t.selectionEnd, "end"); t.focus(); t.dispatchEvent(new Event("input"));
   });
-  $("logout").addEventListener("click", () => { token = ""; location.reload(); });
-  $("toSetup").addEventListener("click", () => { show("setup"); $("setupBack").hidden = false; });
-  $("toLogin").addEventListener("click", () => show("login"));
 
-  start();
+  // ---------- tab-lar
+  document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("on", x === b));
+    ["products", "cats", "settings"].forEach((t) => ($("tab-" + t).hidden = t !== b.dataset.tab));
+  }));
+
+  // ---------- yadda saxla: tək commit (şəkillər + məhsullar + ayarlar)
+  $("discard").addEventListener("click", () => {
+    if (!confirm("Bütün yadda saxlanmamış dəyişikliklər ləğv edilsin?")) return;
+    draft = clone({ products: base.products, categories: base.categories, settings: base.settings });
+    pending.clear(); buildFilter(); renderList(); renderCats(); fillSettings(); updateBar();
+  });
+
+  $("save").addEventListener("click", async () => {
+    if (!dirty()) return;
+    const btn = $("save"); btn.disabled = true; $("discard").disabled = true;
+    try {
+      updateBar("Yoxlanılır...");
+      const cur = await api("contents/" + PRODUCTS_PATH + "?ref=" + BRANCH);
+      if (cur.sha !== base.sha) throw Object.assign(new Error("conflict"), { conflict: true });
+      const ref = await api("git/ref/heads/" + BRANCH);
+      const commit = await api("git/commits/" + ref.object.sha);
+
+      const used = new Set(draft.products.flatMap((p) => p.images || []));
+      const oldPaths = new Set(base.products.flatMap((p) => p.images || []));
+      const entries = [];
+      const toSend = [...pending].filter(([path]) => used.has(path));
+      let i = 0;
+      for (const [path, v] of toSend) {
+        updateBar("Şəkillər yüklənir... (" + (++i) + "/" + toSend.length + ")");
+        const b = await post("git/blobs", { content: v.b64, encoding: "base64" });
+        entries.push({ path, mode: "100644", type: "blob", sha: b.sha });
+      }
+      for (const path of oldPaths) if (!used.has(path) && path.startsWith("data/img/")) entries.push({ path, mode: "100644", type: "blob", sha: null });
+
+      updateBar("Yazılır...");
+      const out = { categories: draft.categories, products: draft.products.map((p) => ({
+        id: p.id, sku: p.sku || "", name: p.name, category: p.category || "", price: p.price == null ? null : p.price,
+        images: p.images || [], description: p.description || "", officialUrl: p.officialUrl || "" })) };
+      const pb = await post("git/blobs", { content: JSON.stringify(out, null, 1) + "\n", encoding: "utf-8" });
+      entries.push({ path: PRODUCTS_PATH, mode: "100644", type: "blob", sha: pb.sha });
+      if (!same(draft.settings, base.settings)) {
+        const sb = await post("git/blobs", { content: JSON.stringify(draft.settings, null, 1) + "\n", encoding: "utf-8" });
+        entries.push({ path: SETTINGS_PATH, mode: "100644", type: "blob", sha: sb.sha });
+      }
+      const tree = await post("git/trees", { base_tree: commit.tree.sha, tree: entries });
+      const nc = await post("git/commits", { message: "Admin paneldən yeniləmə", tree: tree.sha, parents: [ref.object.sha] });
+      await api("git/refs/heads/" + BRANCH, { method: "PATCH", body: JSON.stringify({ sha: nc.sha, force: false }) });
+
+      const np = await api("contents/" + PRODUCTS_PATH + "?ref=" + BRANCH);
+      base = { products: clone(out.products), categories: clone(out.categories), settings: clone(draft.settings), sha: np.sha };
+      draft = clone({ products: base.products, categories: base.categories, settings: base.settings });
+      renderList(); renderCats(); updateBar("Yadda saxlandı. Saytda 1-2 dəqiqəyə görünəcək.", "ok");
+    } catch (e) {
+      updateBar(e.conflict
+        ? "Bu arada başqa yerdən dəyişiklik edilib. Heç nə itirilmədi, amma saxlamaq olmur: səhifəni yeniləyib dəyişiklikləri təkrar edin."
+        : "Xəta: " + e.message, "err");
+    } finally { btn.disabled = !dirty(); $("discard").disabled = !dirty(); }
+  });
+
+  start().catch((e) => { show("login"); say($("loginMsg"), e.message, false); });
 })();
 </script>
 </body>

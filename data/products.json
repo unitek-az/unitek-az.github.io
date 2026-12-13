@@ -1,0 +1,1179 @@
+{
+ "categories": [
+  "Kabellər",
+  "Şəbəkə Kabelləri (Patch Cord)",
+  "Perexodniklər",
+  "USB Hub və Docking",
+  "Yaddaş cihazları",
+  "Mouse & Klaviatura",
+  "Aksesuarlar"
+ ],
+ "products": [
+  {
+   "id": "p1",
+   "sku": "D1092A",
+   "category": "USB Hub və Docking",
+   "name": "9-in-1 USB-C Keyboard Hub",
+   "price": 120.0,
+   "images": [
+    "data/img/p1-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/uhub-prime-9-in-1-usb-c-hub-keyboard"
+  },
+  {
+   "id": "p2",
+   "sku": "H1314A01-EU",
+   "category": "USB Hub və Docking",
+   "name": "7-in-1 Individual Switches Hub",
+   "price": 50.0,
+   "images": [
+    "data/img/p2-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/7-in-1-individual-switches-hub?variant=45895711031525"
+  },
+  {
+   "id": "p3",
+   "sku": "T1037A01",
+   "category": "USB Hub və Docking",
+   "name": "5-in-1 External Optical Drive with USB Hub",
+   "price": 60.0,
+   "images": [
+    "data/img/p3-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/5-in-1-external-optical-drive-with-usb-hub"
+  },
+  {
+   "id": "p4",
+   "sku": "Y-1096",
+   "category": "Perexodniklər",
+   "name": "SmartLink Manta USB 3.0 to 2.5\" SATA III Adapter",
+   "price": 14.0,
+   "images": [
+    "data/img/p4-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb3-0-to-sata6g-adapter"
+  },
+  {
+   "id": "p5",
+   "sku": "V1183A01",
+   "category": "Perexodniklər",
+   "name": "Wireless HDMI Transmitter & Receiver Kit",
+   "price": 180.0,
+   "images": [
+    "data/img/p5-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/wireless-hdmi-transmitter-receiver-kit"
+  },
+  {
+   "id": "p6",
+   "sku": "V1184A01",
+   "category": "Perexodniklər",
+   "name": "USB-C Wireless HDMI Extender Kit",
+   "price": 150.0,
+   "images": [
+    "data/img/p6-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb-c-wireless-hdmi-extender-kit"
+  },
+  {
+   "id": "p7",
+   "sku": "H1112DGY01",
+   "category": "USB Hub və Docking",
+   "name": "HUB Q4 4-in-1 10Gbps USB-C Hub with 2 USB-A & 2 USB-C Ports",
+   "price": 34.0,
+   "images": [
+    "data/img/p7-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/uhub-q4-4-in-1-10gbps-usb-c-hub-with-2-usb-a-2-usb-c-ports"
+  },
+  {
+   "id": "p8",
+   "sku": "H1209AGY01",
+   "category": "USB Hub və Docking",
+   "name": "HUB S7 7-in-1 5Gbps Hub with 7 USB-A Ports",
+   "price": 15.0,
+   "images": [
+    "data/img/p8-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/uhub-s7-7-in-1-5gbps-hub-with-7-usb-a-ports"
+  },
+  {
+   "id": "p9",
+   "sku": "D1051A",
+   "category": "USB Hub və Docking",
+   "name": "HUB P5 Trio 5-in-1 USB-C Hub with MST Triple Monitor and 100W Power Delivery",
+   "price": 45.0,
+   "images": [
+    "data/img/p9-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/uhub-p5-trio-5gbps-5-port-aluminium-hub-with-dual-hdmi-vga-100w-pd-port"
+  },
+  {
+   "id": "p10",
+   "sku": "H1315B01",
+   "category": "USB Hub və Docking",
+   "name": "10-in-1 Individual Switches Hub",
+   "price": 75.0,
+   "images": [
+    "data/img/p10-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/10-in-1-individual-switches-hub?variant=45895264338149"
+  },
+  {
+   "id": "p11",
+   "sku": "H1319AWH01",
+   "category": "USB Hub və Docking",
+   "name": "Bi-Directional Hub with Detachable Cable",
+   "price": 18.0,
+   "images": [
+    "data/img/p11-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/bi-directional-hub-with-detachable-cable?variant=45937732223205"
+  },
+  {
+   "id": "p12",
+   "sku": "V1130A01",
+   "category": "Perexodniklər",
+   "name": "4K HDMI Splitter 1 In 2 Out",
+   "price": 25.0,
+   "images": [
+    "data/img/p12-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/4k-hdmi-splitter-1-in-2-out?variant=45771231297765"
+  },
+  {
+   "id": "p13",
+   "sku": "H1335AGY01",
+   "category": "USB Hub və Docking",
+   "name": "HUB S7+ 7-in-1 USB-C Hub With 3 USB-C 10Gbps Ports and 4 USB-A 5 Gbps Ports",
+   "price": 41.0,
+   "images": [
+    "data/img/p13-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/uhub-s7-7-in-1-usb-c-hub?variant=47790523678949"
+  },
+  {
+   "id": "p14",
+   "sku": "D1113BGY01",
+   "category": "USB Hub və Docking",
+   "name": "HUB U11+ 11-in-1 USB-C Hub with Dual Display",
+   "price": 77.0,
+   "images": [
+    "data/img/p14-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/uhub-u11-11-in-1-usb-c-hub-with-dual-display"
+  },
+  {
+   "id": "p15",
+   "sku": "Y-3470",
+   "category": "Perexodniklər",
+   "name": "USB 3.0 to Gigabit Ethernet Adapter Black",
+   "price": 21.0,
+   "images": [
+    "data/img/p15-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb-3-0-gigabit-ethernet-adapter"
+  },
+  {
+   "id": "p16",
+   "sku": "V1112ABK01",
+   "category": "Perexodniklər",
+   "name": "VGA to HDMI Adapter",
+   "price": 15.0,
+   "images": [
+    "data/img/p16-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/vga-to-hdmi-adapter"
+  },
+  {
+   "id": "p17",
+   "sku": "Y-1096A",
+   "category": "Perexodniklər",
+   "name": "SmartLink Manta C USB-C to 2.5\" SATA III Adapter",
+   "price": 15.0,
+   "images": [
+    "data/img/p17-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/smartlink-manta-c-usb3-1-type-c-to-2-5-sata6g-converter"
+  },
+  {
+   "id": "p18",
+   "sku": "A1046ABK03",
+   "category": "Perexodniklər",
+   "name": "8K HDMI 90 and 270 Degree Right Angle Adapter",
+   "price": 5.0,
+   "images": [
+    "data/img/p18-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/8k-hdmi-90-and-270-degree-right-angle-adapter"
+  },
+  {
+   "id": "p19",
+   "sku": "V1187ABK01",
+   "category": "Perexodniklər",
+   "name": "USB-C F to HDMI M Adapter",
+   "price": 14.0,
+   "images": [
+    "data/img/p19-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb-c-to-hdmi-adapter"
+  },
+  {
+   "id": "p20",
+   "sku": "V1187BBK01",
+   "category": "Perexodniklər",
+   "name": "HDMI to USB-C Adapter",
+   "price": 25.0,
+   "images": [
+    "data/img/p20-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/hdmi-to-usb-c-adapter"
+  },
+  {
+   "id": "p21",
+   "sku": "V1610A01",
+   "category": "Kabellər",
+   "name": "DisplayPort 1.4 to HDMI 8K Cable",
+   "price": 35.0,
+   "images": [
+    "data/img/p21-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/displayport-1-4-to-hdmi-8k-cable"
+  },
+  {
+   "id": "p22",
+   "sku": "V1608A",
+   "category": "Kabellər",
+   "name": "DP 1.2 to HDMI 4K Cable 1.8M",
+   "price": 19.0,
+   "images": [
+    "data/img/p22-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/dp-1-2-to-hdmi-4k-cable-1-8m"
+  },
+  {
+   "id": "p23",
+   "sku": "Y-5118CA",
+   "category": "Kabellər",
+   "name": "DisplayPort to HDMI 1080P Full HD Cable",
+   "price": 12.0,
+   "images": [
+    "data/img/p23-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/displayport-to-hdmi-male-cable"
+  },
+  {
+   "id": "p24",
+   "sku": "A1048ABK01",
+   "category": "Perexodniklər",
+   "name": "10Gbps USB-C to USB-A Adapter",
+   "price": 7.0,
+   "images": [
+    "data/img/p24-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/10gbps-usb-c-to-usb-a-adapter"
+  },
+  {
+   "id": "p25",
+   "sku": "B105B",
+   "category": "Perexodniklər",
+   "name": "USB Bluetooth 5.3 Adapter",
+   "price": 11.0,
+   "images": [
+    "data/img/p25-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb-bluetooth-5-3-adapter"
+  },
+  {
+   "id": "p26",
+   "sku": "A1026BK",
+   "category": "Perexodniklər",
+   "name": "RJ45 Coupler Ethernet Connector",
+   "price": 3.0,
+   "images": [
+    "data/img/p26-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/rj45-coupler-ethernet-connector"
+  },
+  {
+   "id": "p27",
+   "sku": "Y-3465GY01",
+   "category": "Perexodniklər",
+   "name": "USB-C to Gigabit Ethernet Adapter",
+   "price": 22.0,
+   "images": [
+    "data/img/p27-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb-c-to-gigabit-ethernet-adapter"
+  },
+  {
+   "id": "p28",
+   "sku": "C11079BK",
+   "category": "Kabellər",
+   "name": "4K@60Hz HDMI Cable – 3M",
+   "price": 8.0,
+   "images": [
+    "data/img/p28-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/4k-60hz-hdmi-cable"
+  },
+  {
+   "id": "p29",
+   "sku": "C11079BK",
+   "category": "Kabellər",
+   "name": "4K@60Hz HDMI Cable – 5M",
+   "price": 10.0,
+   "images": [
+    "data/img/p29-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/4k-60hz-hdmi-cable?variant=44417136984293"
+  },
+  {
+   "id": "p30",
+   "sku": "C11079BK",
+   "category": "Kabellər",
+   "name": "4K@60Hz HDMI Cable – 10M",
+   "price": 20.0,
+   "images": [
+    "data/img/p30-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/4k-60hz-hdmi-cable"
+  },
+  {
+   "id": "p31",
+   "sku": "C11079BK",
+   "category": "Kabellər",
+   "name": "4K@60Hz HDMI Cable – 15M",
+   "price": 30.0,
+   "images": [
+    "data/img/p31-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/4k-60hz-hdmi-cable"
+  },
+  {
+   "id": "p32",
+   "sku": "C11079BK",
+   "category": "Kabellər",
+   "name": "4K@60Hz HDMI Cable – 20M",
+   "price": 40.0,
+   "images": [
+    "data/img/p32-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/4k-60hz-hdmi-cable"
+  },
+  {
+   "id": "p33",
+   "sku": "C1626GY01",
+   "category": "Kabellər",
+   "name": "Gaming 8K@120Hz DisplayPort 2.1 Cable – 1.5M",
+   "price": 14.0,
+   "images": [
+    "data/img/p33-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/gaming-8k-120hz-displayport-2-1-cable"
+  },
+  {
+   "id": "p34",
+   "sku": "C1626GY01",
+   "category": "Kabellər",
+   "name": "Gaming 8K@120Hz DisplayPort 2.1 Cable – 2M",
+   "price": 15.0,
+   "images": [
+    "data/img/p34-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/gaming-8k-120hz-displayport-2-1-cable?variant=44550079054053"
+  },
+  {
+   "id": "p35",
+   "sku": "C1626GY01",
+   "category": "Kabellər",
+   "name": "Gaming 8K@120Hz DisplayPort 2.1 Cable – 3M",
+   "price": 18.0,
+   "images": [
+    "data/img/p35-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/gaming-8k-120hz-displayport-2-1-cable"
+  },
+  {
+   "id": "p36",
+   "sku": "C14123BK",
+   "category": "Kabellər",
+   "name": "100W USB-C Cable 90 Degree – 1M",
+   "price": 7.0,
+   "images": [
+    "data/img/p36-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/90-degree-usb-c-charging-cable"
+  },
+  {
+   "id": "p37",
+   "sku": "C14123BK",
+   "category": "Kabellər",
+   "name": "100W USB-C Cable 90 Degree – 2M",
+   "price": 10.0,
+   "images": [
+    "data/img/p37-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/90-degree-usb-c-charging-cable"
+  },
+  {
+   "id": "p38",
+   "sku": "Y-C4001GBK2",
+   "category": "Kabellər",
+   "name": "USB 2.0 to USB-B Cable – 2M",
+   "price": 2.5,
+   "images": [
+    "data/img/p38-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb2-0-usb-a-m-to-usb-b-m-cable?variant=32990742413389"
+  },
+  {
+   "id": "p39",
+   "sku": "Y-C420GBK2",
+   "category": "Kabellər",
+   "name": "USB 2.0 to USB-B Cable – 3M",
+   "price": 3.5,
+   "images": [
+    "data/img/p39-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb2-0-usb-a-m-to-usb-b-m-cable?variant=32990742446157"
+  },
+  {
+   "id": "p40",
+   "sku": "Y-C421GBK2",
+   "category": "Kabellər",
+   "name": "USB 2.0 to USB-B Cable – 5M",
+   "price": 5.0,
+   "images": [
+    "data/img/p40-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb2-0-usb-a-m-to-usb-b-m-cable?variant=32990742478925"
+  },
+  {
+   "id": "p41",
+   "sku": "Y-C137M",
+   "category": "Kabellər",
+   "name": "4K 60Hz High Speed HDMI Cable – 1.5M",
+   "price": 5.0,
+   "images": [
+    "data/img/p41-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/hdmi-m-to-hdmi-m-cable?variant=32990744412237"
+  },
+  {
+   "id": "p42",
+   "sku": "Y-3036",
+   "category": "Yaddaş cihazları",
+   "name": "DiskGuard Raiden 2.5\" SATA III HDD/SSD Hard Disk Enclosure",
+   "price": 19.0,
+   "images": [
+    "data/img/p42-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb3-0-to-sata6g-2-5-hdd-ssd-hard-disk-enclosure"
+  },
+  {
+   "id": "p43",
+   "sku": "Y-3036A",
+   "category": "Yaddaş cihazları",
+   "name": "DiskGuard Raiden 2.5\" USB-C to SATA III HDD/SSD Enclosure",
+   "price": 20.0,
+   "images": [
+    "data/img/p43-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/diskguard-raiden-2-5"
+  },
+  {
+   "id": "p44",
+   "sku": "Y-3035",
+   "category": "Yaddaş cihazları",
+   "name": "DiskGuard Raiden SATA III 2.5\"/3.5\" HDD/SSD Hard Disk Enclosure",
+   "price": 35.0,
+   "images": [
+    "data/img/p44-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/usb3-0-to-sata6g-2-5-3-5-hard-disk-enclosure?variant=43500209930469"
+  },
+  {
+   "id": "p45",
+   "sku": "S1251AGY01",
+   "category": "Yaddaş cihazları",
+   "name": "SolidForce Smart Anti-loss M.2 SSD Enclosure",
+   "price": 45.0,
+   "images": [
+    "data/img/p45-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/solidforce-smart-anti-loss-m-2-ssd-enclosure"
+  },
+  {
+   "id": "p46",
+   "sku": "S1229CBK01",
+   "category": "Yaddaş cihazları",
+   "name": "M.2 NVMe & SATA SSD Enclosure",
+   "price": 60.0,
+   "images": [
+    "data/img/p46-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/m-2-nvme-sata-ssd-enclosure"
+  },
+  {
+   "id": "p47",
+   "sku": "T054AGY01",
+   "category": "Mouse & Klaviatura",
+   "name": "SlimDuo 2.4GHz Wireless Keyboard and Mouse Combo",
+   "price": 34.0,
+   "images": [
+    "data/img/p47-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/slimduo-2-4ghz-wireless-keyboard-and-mouse-combo?variant=68323902554341"
+  },
+  {
+   "id": "p48",
+   "sku": "T060AGY01",
+   "category": "Mouse & Klaviatura",
+   "name": "SlimTrack 2.4GHz Wireless Optical Mouse",
+   "price": 10.0,
+   "images": [
+    "data/img/p48-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/slimtrack-2-4ghz-wireless-optical-mouse"
+  },
+  {
+   "id": "p49",
+   "sku": "T052AGY01",
+   "category": "Mouse & Klaviatura",
+   "name": "SlimTap Ultra Light Wired Keyboard with 104 keys",
+   "price": 26.0,
+   "images": [
+    "data/img/p49-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/slimtap-ultra-light-wired-keyboard-with-104-keys?variant=68323859857637"
+  },
+  {
+   "id": "p50",
+   "sku": "T060BGY01",
+   "category": "Mouse & Klaviatura",
+   "name": "SlimTrack Wired Optical Mouse",
+   "price": 7.0,
+   "images": [
+    "data/img/p50-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/slimtrack-wired-optical-mouse"
+  },
+  {
+   "id": "p51",
+   "sku": "Y-C809ABL",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 6 UTP RJ45 Ethernet Cable – 1M",
+   "price": 2.0,
+   "images": [
+    "data/img/p51-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/utp-cat-6-cable"
+  },
+  {
+   "id": "p52",
+   "sku": "Y-C810ABL",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 6 UTP RJ45 Ethernet Cable – 2M",
+   "price": 2.8,
+   "images": [
+    "data/img/p52-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/utp-cat-6-cable"
+  },
+  {
+   "id": "p53",
+   "sku": "Y-C811ABL",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 6 UTP RJ45 Ethernet Cable – 3M",
+   "price": 3.3,
+   "images": [
+    "data/img/p53-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/utp-cat-6-cable"
+  },
+  {
+   "id": "p54",
+   "sku": "Y-C812ABL",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 6 UTP RJ45 Ethernet Cable – 5M",
+   "price": 4.2,
+   "images": [
+    "data/img/p54-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/utp-cat-6-cable"
+  },
+  {
+   "id": "p55",
+   "sku": "C1808HBK",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 7 SFTP RJ45 Ethernet Cable – 0.5M",
+   "price": 3.0,
+   "images": [
+    "data/img/p55-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-7-sftp-8p8c-rj45-ethernet-cable"
+  },
+  {
+   "id": "p56",
+   "sku": "C1810HBK",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 7 SFTP RJ45 Ethernet Cable – 2M",
+   "price": 4.5,
+   "images": [
+    "data/img/p56-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-7-sftp-8p8c-rj45-ethernet-cable"
+  },
+  {
+   "id": "p57",
+   "sku": "C1811HBK",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 7 SFTP RJ45 Ethernet Cable – 3M",
+   "price": 5.0,
+   "images": [
+    "data/img/p57-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-7-sftp-8p8c-rj45-ethernet-cable"
+  },
+  {
+   "id": "p58",
+   "sku": "C1812HBK",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 7 SFTP RJ45 Ethernet Cable – 5M",
+   "price": 7.0,
+   "images": [
+    "data/img/p58-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-7-sftp-8p8c-rj45-ethernet-cable"
+  },
+  {
+   "id": "p59",
+   "sku": "C1813HBK",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 7 SFTP RJ45 Ethernet Cable – 10M",
+   "price": 13.0,
+   "images": [
+    "data/img/p59-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-7-sftp-8p8c-rj45-ethernet-cable"
+  },
+  {
+   "id": "p60",
+   "sku": "C1814HBK",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 7 SFTP RJ45 Ethernet Cable – 15M",
+   "price": 17.0,
+   "images": [
+    "data/img/p60-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-7-sftp-8p8c-rj45-ethernet-cable"
+  },
+  {
+   "id": "p61",
+   "sku": "C1815HBK",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 7 SFTP RJ45 Ethernet Cable – 20M",
+   "price": 20.0,
+   "images": [
+    "data/img/p61-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-7-sftp-8p8c-rj45-ethernet-cable"
+  },
+  {
+   "id": "p62",
+   "sku": "C18149AGY03",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 8 Ethernet Cable – 1M",
+   "price": 6.0,
+   "images": [
+    "data/img/p62-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-8-ethernet-cable"
+  },
+  {
+   "id": "p63",
+   "sku": "C18149AGY03",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 8 Ethernet Cable – 1.5M",
+   "price": 6.5,
+   "images": [
+    "data/img/p63-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-8-ethernet-cable"
+  },
+  {
+   "id": "p64",
+   "sku": "C18149AGY03",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 8 Ethernet Cable – 2M",
+   "price": 7.0,
+   "images": [
+    "data/img/p64-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-8-ethernet-cable"
+  },
+  {
+   "id": "p65",
+   "sku": "C18149AGY03",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 8 Ethernet Cable – 3M",
+   "price": 9.0,
+   "images": [
+    "data/img/p65-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-8-ethernet-cable"
+  },
+  {
+   "id": "p66",
+   "sku": "C18149AGY03",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 8 Ethernet Cable – 5M",
+   "price": 11.0,
+   "images": [
+    "data/img/p66-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-8-ethernet-cable"
+  },
+  {
+   "id": "p67",
+   "sku": "C18149AGY03",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 8 Ethernet Cable – 8M",
+   "price": 15.0,
+   "images": [
+    "data/img/p67-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-8-ethernet-cable"
+  },
+  {
+   "id": "p68",
+   "sku": "C18149AGY03",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 8 Ethernet Cable – 10M",
+   "price": 20.0,
+   "images": [
+    "data/img/p68-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-8-ethernet-cable"
+  },
+  {
+   "id": "p69",
+   "sku": "C18149AGY03",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 8 Ethernet Cable – 15M",
+   "price": 25.0,
+   "images": [
+    "data/img/p69-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-8-ethernet-cable"
+  },
+  {
+   "id": "p70",
+   "sku": "C18149AGY03",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Cat 8 Ethernet Cable – 20M",
+   "price": 35.0,
+   "images": [
+    "data/img/p70-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/cat-8-ethernet-cable"
+  },
+  {
+   "id": "p71",
+   "sku": "OT1091ATP01",
+   "category": "Perexodniklər",
+   "name": "RJ45 Cat.6 Pass-Through Connector",
+   "price": 9.0,
+   "images": [
+    "data/img/p71-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/rj45-cat-6-pass-through-connector"
+  },
+  {
+   "id": "p72",
+   "sku": "OT136ARD01",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "UNITEK 4P/6P/8P Multi-Function Ratchet Network Cable Crimping Tool",
+   "price": 15.0,
+   "images": [
+    "data/img/p72-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/4p-6p-8p-multi-function-ratchet-network-cable-crimping-tool"
+  },
+  {
+   "id": "p73",
+   "sku": "OT140AGY01",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
+   "name": "Network Ethernet Cable Tester",
+   "price": 20.0,
+   "images": [
+    "data/img/p73-0.jpg"
+   ],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/network-ethernet-cable-tester"
+  },
+  {
+   "id": "p74",
+   "sku": "V1441AGY01",
+   "category": "Kabellər",
+   "name": "Type-C to DP & DP to Type-C Bi-directional Cable",
+   "price": null,
+   "images": [],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/16k-usb-c-to-displayport-bidirectional-cable"
+  },
+  {
+   "id": "p75",
+   "sku": "D1135AGY01",
+   "category": "USB Hub və Docking",
+   "name": "Universal DisplayLink Triple 4K Docking Station, 15-in-1; Supports MST for Mac M1, PD100W and Dual Card Reader",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/universal-displaylink-triple-4k-docking-station"
+  },
+  {
+   "id": "p76",
+   "sku": "D1120A01",
+   "category": "USB Hub və Docking",
+   "name": "6-in-1 USB-C 10Gbps Hub",
+   "price": null,
+   "images": [],
+   "description": "",
+   "officialUrl": "https://www.unitek-products.com/products/6-in-1-usb-c-hub-with-m-2-ssd-enclosure"
+  },
+  {
+   "id": "p77",
+   "sku": "D1104A01",
+   "category": "USB Hub və Docking",
+   "name": "13-in-1 USB-C 10Gbps Universal Docking Station",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/usb-c-8k-docking-station-with-100w-pd"
+  },
+  {
+   "id": "p78",
+   "sku": "V1404BGY01",
+   "category": "Perexodniklər",
+   "name": "USB-C to Dual HDMI 4K Adapter",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/usb-c-to-dual-hdmi-4k-60hz-adapter"
+  },
+  {
+   "id": "p79",
+   "sku": "V1404A",
+   "category": "Perexodniklər",
+   "name": "USB-C to Dual DP1.4 8K Adapter with MST",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/usb-c-to-dual-displayport-adapter"
+  },
+  {
+   "id": "p80",
+   "sku": "Y-3465AGY01",
+   "category": "Perexodniklər",
+   "name": "USB-C/A to Gigabit Ethernet Adapter",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": ""
+  },
+  {
+   "id": "p81",
+   "sku": "D1106AGY01",
+   "category": "USB Hub və Docking",
+   "name": "USB Type-C 10Gbps Dual Host Switch Functional Universal Docking Station",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/uhub15-usb-c-triple-4k-kvm-docking-station"
+  },
+  {
+   "id": "p82",
+   "sku": "D1113A",
+   "category": "USB Hub və Docking",
+   "name": "9-in-1 USB-C 5Gbps Hub",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/9-in-1-usb-c-hub-dual-display-multi-port-hub-with-100w-pd-gigabit-ethernet-and-card-reader"
+  },
+  {
+   "id": "p83",
+   "sku": "D1113CGY01",
+   "category": "USB Hub və Docking",
+   "name": "6-in-1 USB-C HUB (USB3.0*3+HDMI+RJ45+PD3.0)",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/uhub-h6-6-in-1-usb-c-hub-with-pd-100w"
+  },
+  {
+   "id": "p84",
+   "sku": "D1137AGY01",
+   "category": "Aksesuarlar",
+   "name": "USB-C Foldable Laptop Stand with Docking Station",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/usb-c-foldable-laptop-stand-with-docking-station"
+  },
+  {
+   "id": "p85",
+   "sku": "V1423A",
+   "category": "Kabellər",
+   "name": "1.8M USB-C to HDMI Adapter Cable",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/usb-c-to-hdmi-4k-cable-1-8m"
+  },
+  {
+   "id": "p86",
+   "sku": "V1416B",
+   "category": "Perexodniklər",
+   "name": "USB-C to HDMI 2.1 8K60Hz (4K120Hz) Adapter",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/8k-usb-c-to-hdmi-2-1-adapter-with-hdcp2-3"
+  },
+  {
+   "id": "p87",
+   "sku": "V1415A",
+   "category": "Perexodniklər",
+   "name": "USB-C to DP1.4 8K 60Hz Adapter",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/usb-c-to-displayport1-4-adapter"
+  },
+  {
+   "id": "p88",
+   "sku": "D1156AGY01",
+   "category": "Mouse & Klaviatura",
+   "name": "78 Keys Compact Wired USB Keyboard with HUB (2*Type-A(5Gbps)+1*Type-C(5Gbps)+PD100W+HDMI(4K60Hz)+Gigabit Ethernet)(L=120cm)",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/7-in-1-usb-c-ethernet-keyboard-hub"
+  },
+  {
+   "id": "p89",
+   "sku": "H1340BGY01",
+   "category": "USB Hub və Docking",
+   "name": "4-IN-1 USB-C/A Hub (USB-A 3.0*4)",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/omni-q4-4-in-1-usb-hub"
+  },
+  {
+   "id": "p90",
+   "sku": "H1315B01-EU",
+   "category": "USB Hub və Docking",
+   "name": "10-in-1 USB-C 5Gbps Hub with Power Switch, 12V 3A EU Power Adapter",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/10-in-1-individual-switches-hub"
+  },
+  {
+   "id": "p91",
+   "sku": "OT155SL",
+   "category": "Aksesuarlar",
+   "name": "Adjustable Laptop Stand, Size: 240*164*4MM",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/mechanical-foldable-laptop-stand"
+  },
+  {
+   "id": "p92",
+   "sku": "P1128ABK01-EU",
+   "category": "Aksesuarlar",
+   "name": "EU 20W 2-Port Wall Charger",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/zeno-20w-dual-port-gan-wall-charger"
+  },
+  {
+   "id": "p93",
+   "sku": "C14158ABK01-3M",
+   "category": "Kabellər",
+   "name": "3M USB2.0 60W CM/CM Cable",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/pd-60w-usb-c-charging-cable-with-led-display"
+  },
+  {
+   "id": "p94",
+   "sku": "P1129ABK01-EU",
+   "category": "Aksesuarlar",
+   "name": "EU 45W 2-Port GaN USB C Charger (C1&C2 20W+20W)",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/zeno-45w-gan-wall-charger"
+  },
+  {
+   "id": "p95",
+   "sku": "P1130ABK01-EU",
+   "category": "Aksesuarlar",
+   "name": "EU 2C+1A 65W MAX GAN Smart Charging Station (C1 47W+C2&A1 15W)",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/zeno-65w-3-port-gan-wall-charger"
+  },
+  {
+   "id": "p96",
+   "sku": "P1131ABK01-EU",
+   "category": "Aksesuarlar",
+   "name": "EU 3C+1A 100W MAX GAN Smart Charging Station",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/rexo-100w-4-port-gan-charger-with-smart-display"
+  },
+  {
+   "id": "p100",
+   "sku": "C11086GY01-3M",
+   "category": "Kabellər",
+   "name": "3M HDMI 2.1 Male to Male Cable 8K60Hz, Copper Clad Steel",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/8k-hdmi-2-1-cable"
+  },
+  {
+   "id": "p101",
+   "sku": "C11086GY01-5M",
+   "category": "Kabellər",
+   "name": "5M HDMI 2.1 Male to Male Cable 8K60Hz, Copper Clad Steel",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/8k-hdmi-2-1-cable"
+  },
+  {
+   "id": "p102",
+   "sku": "Y-A025CGY",
+   "category": "Perexodniklər",
+   "name": "5Gbps USB-C to USB-A Adapter",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/usb3-1-type-c-to-usb-a-adaptor"
+  },
+  {
+   "id": "p103",
+   "sku": "A1049ABK01",
+   "category": "Perexodniklər",
+   "name": "10Gbps USB-A to USB-C Adapter, High-Speed Data Sync & 3A Fast Charging Type A to C Converter",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/10gbps-usb-a-to-usb-c-adapter"
+  },
+  {
+   "id": "p104",
+   "sku": "Y-6332",
+   "category": "Perexodniklər",
+   "name": "DisplayPort to HDMI Adapter (Support 4K)",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/displayport-to-hdmi-converter-support-4k"
+  },
+  {
+   "id": "p105",
+   "sku": "U1343AGY01",
+   "category": "Perexodniklər",
+   "name": "USB C to 5Gbps Ethernet Adapter",
+   "price": null,
+   "images": [],
+   "description": "Rəsmi məhsul şəkli əlavə edilməlidir.",
+   "officialUrl": "https://www.unitek-products.com/products/usb-c-to-5gbps-ethernet-adapter"
+  }
+ ]
+}

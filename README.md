@@ -1,26 +1,25 @@
-# UNITEK — Qiymət Siyahısı
+# UNITEK qiymət siyahısı
 
-UNITEK məhsullarının premium qiymət siyahısı. Sayt GitHub Pages ilə avtomatik yayımlanır.
+- Sayt: https://unitek-az.github.io/
+- Admin: https://unitek-az.github.io/admin.html (saytda düymə yoxdur, ünvanı birbaşa yazmaq lazımdır)
 
-**Sayt:** https://unitek-az.github.io/
+## Necə işləyir
+Sayt tam statikdir, ayrıca server yoxdur. Məhsullar `data/products.json` faylında, şəkillər `data/img/` qovluğunda,
+WhatsApp nömrəsi və mesaj şablonu `data/settings.json` faylındadır.
 
-**Admin panel:** https://unitek-az.github.io/admin.html
+Admin paneli bu faylları GitHub API ilə birbaşa yazır (hər «Yadda saxla» bir commit). Commit-dən sonra
+GitHub Actions saytı 1-2 dəqiqəyə yeniləyir.
 
-## Necə yenilənir?
+Panelin açarı (GitHub token) admin şifrəsi ilə şifrələnib `extra/admin-key.json` faylında saxlanılır.
 
-1. **UNITEK Manager** proqramında qiymətləri və məhsulları dəyişin.
-2. **Production Update** düyməsini basın.
-3. Proqram yeni `index.html` faylını bu repoya göndərir.
-4. Sayt 1–2 dəqiqə ərzində avtomatik yenilənir.
+## Admin paneldə
+- Məhsul əlavə et / redaktə et / sil, şəkil yüklə (avtomatik kiçildilir)
+- Siyahıda qiyməti birbaşa yaz
+- Kateqoriyalar (ad, sıra, silmə)
+- WhatsApp nömrəsi və mesaj şablonu: `{firma}`, `{mehsullar}`, `{cemi}`
 
-## Vacib qeydlər
+## Müştəri tərəfi
+Səbətə at, sayını dəyiş, firma adını yaz, «WhatsApp ilə sifariş et». Səbət brauzerdə saxlanılır.
 
-- Bu repo **açıqdır (public)**. Buraya yalnız `index.html` göndərilməlidir — verilənlər bazası, backup və ya şəxsi fayllar heç vaxt göndərilməməlidir.
-- GitHub token-i yalnız bu repoya icazəli olmalıdır (Fine-grained token, `Contents: Read and write`). Token-i heç kimlə və heç bir AI söhbətində paylaşmayın.
-
-## Müştəri düymələri və admin panel
-
-- Hər məhsulun altında **WhatsApp** və **Kopyala** düymələri var. Bunlar `extra/` qovluğundadır və sayt yayımlananda `index.html`-ə avtomatik əlavə olunur, ona görə proqram `index.html`-i yeniləyəndə düymələr itmir.
-- Məhsulların rəsmi Unitek linkləri: `extra/product-links.json` (açar məhsulun adıdır).
-- WhatsApp nömrəsi və mesaj admin paneldən dəyişdirilir və `extra/settings.json`-a yazılır.
-- Admin panel GitHub token-i admin şifrəsi ilə şifrələnmiş halda `extra/admin-key.json`-da saxlayır. Token-in vaxtı bitəndə admin paneldə "Yenilə" ilə yenisi daxil edilir.
+## Diqqət
+Köhnə «UNITEK Manager» proqramı `index.html` faylının üstündən yazır. Onun «Production Update» düyməsini artıq istifadə etməyin.
