@@ -1,0 +1,26 @@
+.card { display: flex; flex-direction: column; }
+.card .price { margin-bottom: 14px; }
+.u-actions { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.u-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 40px; padding: 8px 10px; border-radius: 10px; cursor: pointer;
+  font: 650 12.5px/1.1 "Segoe UI", Arial, sans-serif; letter-spacing: .2px;
+  border: 1px solid #343b49; background: #171c26; color: #dfe4ec;
+  transition: background .2s, border-color .2s, color .2s;
+  -webkit-tap-highlight-color: transparent;
+}
+.u-btn svg { width: 16px; height: 16px; flex: none; }
+.u-btn span { white-space: nowrap; }
+.u-wa { background: #128c4a; border-color: #1fa85d; color: #fff; }
+.u-wa:hover { background: #17a257; }
+.u-copy:hover { background: #b51f31; border-color: #e34b5b; color: #fff; }
+.u-btn:focus-visible { outline: 2px solid #f05a6b; outline-offset: 2px; }
+.card.u-focus { border-color: #e34b5b; box-shadow: 0 0 0 3px #e34b5b66, 0 15px 38px #0009; }
+
+.u-toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px);
+  background: #f6f7fa; color: #10131a; padding: 10px 16px; border-radius: 999px;
+  font: 600 13px "Segoe UI", Arial, sans-serif; box-shadow: 0 8px 25px #0008;
+  opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 9999;
+}
+.u-toast.show { opacity: 1; transform: translate(-50%, 0); }

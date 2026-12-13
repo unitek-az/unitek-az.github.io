@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>UNITEK | Admin</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:#090b10;color:#f6f7fa;font-family:"Segoe UI",Arial,sans-serif}
+  header{padding:24px 6%;background:linear-gradient(120deg,#151923,#08090d);border-bottom:1px solid #292e39;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  header b{font-size:26px;letter-spacing:3px}
+  header span{color:#ed4054;font-size:11px;letter-spacing:3px}
+  header a{margin-left:auto;color:#9ba4b3;font-size:13px;text-decoration:none}
+  header a:hover{color:#fff}
+  main{max-width:620px;margin:0 auto;padding:32px 16px 60px}
+  .panel{background:linear-gradient(150deg,#191e29,#10131a);border:1px solid #282e3b;border-radius:17px;padding:22px;box-shadow:0 8px 25px #0005}
+  h1{font-size:22px;margin:0 0 6px}
+  p.sub{color:#9ba4b3;margin:0 0 22px;font-size:14px;line-height:1.5}
+  label{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#f05a6b;margin:18px 0 8px}
+  input,textarea{width:100%;background:#0d1016;border:1px solid #343b49;border-radius:10px;color:#f6f7fa;padding:12px 14px;font:15px "Segoe UI",Arial,sans-serif}
+  textarea{min-height:130px;resize:vertical;line-height:1.5}
+  input:focus,textarea:focus{outline:none;border-color:#e34b5b}
+  .hint{color:#8792a3;font-size:12.5px;margin-top:6px;line-height:1.5}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  .chip{border:1px solid #343b49;background:#171c26;color:#dfe4ec;border-radius:30px;padding:6px 11px;font:600 12px "Segoe UI",Arial;cursor:pointer}
+  .chip:hover{background:#b51f31;border-color:#e34b5b}
+  .preview{white-space:pre-wrap;background:#0b3d24;border:1px solid #1fa85d55;border-radius:12px 12px 12px 4px;padding:12px 14px;font-size:14px;line-height:1.5;color:#e9f7ef}
+  button.primary{margin-top:24px;width:100%;border:0;border-radius:11px;padding:14px;background:#b51f31;color:#fff;font:700 15px "Segoe UI",Arial;cursor:pointer}
+  button.primary:hover{background:#cf2438}
+  button.primary:disabled{opacity:.6;cursor:wait}
+  .msg{margin-top:14px;font-size:14px;min-height:20px}
+  .msg.ok{color:#5fd38d}.msg.err{color:#ff7b89}
+  .row{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+  .link{background:none;border:0;color:#9ba4b3;font:13px "Segoe UI",Arial;cursor:pointer;padding:0}
+  .link:hover{color:#fff}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><b>UNITEK</b><span>ADMIN PANEL</span><a href="/">← Sayta qayıt</a></header>
+<main>
+  <section class="panel" id="login">
+    <h1>Giriş</h1>
+    <p class="sub">WhatsApp nömrəsini və mesajı dəyişmək üçün admin şifrəsini daxil edin.</p>
+    <form id="loginForm">
+      <label for="pw">Şifrə</label>
+      <input id="pw" type="password" autocomplete="current-password" required>
+      <button class="primary" type="submit">Daxil ol</button>
+      <div class="msg" id="loginMsg"></div>
+    </form>
+  </section>
+
+  <section class="panel" id="editor" hidden>
+    <h1>WhatsApp ayarları</h1>
+    <p class="sub">Müştəri məhsulun altındakı <b>WhatsApp</b> düyməsini basanda bu nömrəyə, aşağıdakı mesajla yazacaq.</p>
+    <form id="saveForm">
+      <label for="phone">WhatsApp nömrəsi</label>
+      <input id="phone" inputmode="tel" placeholder="994501234567">
+      <div class="hint">Ölkə kodu ilə, boşluqsuz və "+" olmadan: məsələn <b>994501234567</b>. Boş qalsa, müştəri kimə göndərəcəyini özü seçir.</div>
+
+      <label for="message">Mesaj</label>
+      <textarea id="message"></textarea>
+      <div class="hint">Bu sözlər avtomatik məhsulun məlumatı ilə əvəz olunur:</div>
+      <div class="chips">
+        <button type="button" class="chip" data-v="{ad}">{ad} məhsulun adı</button>
+        <button type="button" class="chip" data-v="{kod}">{kod} məhsul kodu</button>
+        <button type="button" class="chip" data-v="{qiymet}">{qiymet} qiymət</button>
+        <button type="button" class="chip" data-v="{link}">{link} məhsulun linki</button>
+      </div>
+
+      <label>Nümunə</label>
+      <div class="preview" id="preview"></div>
+
+      <button class="primary" type="submit" id="saveBtn">Yadda saxla</button>
+      <div class="msg" id="saveMsg"></div>
+      <div class="row">
+        <button type="button" class="link" id="test">WhatsApp-da yoxla ↗</button>
+        <button type="button" class="link" id="logout">Çıxış</button>
+      </div>
+    </form>
+  </section>
+</main>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const SAMPLE = {
+    "{ad}": "Cat 8 Ethernet Cable – 5M",
+    "{kod}": "C18149AGY03",
+    "{qiymet}": "12.00 ₼",
+    "{link}": "https://www.unitek-products.com/products/cat-8-ethernet-cable",
+  };
+  let password = "";
+  try { password = sessionStorage.getItem("unitek-admin") || ""; } catch {}
+
+  const fill = (t) => t.replace(/\{ad\}|\{kod\}|\{qiymet\}|\{link\}/g, (m) => SAMPLE[m]);
+  const preview = () => { $("preview").textContent = fill($("message").value); };
+  const say = (el, text, ok) => { el.textContent = text; el.className = "msg " + (ok ? "ok" : "err"); };
+
+  async function api(body) {
+    const r = await fetch("/api/settings", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ password, ...body }),
+    });
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(data.error || "Xəta baş verdi (" + r.status + ")");
+    return data;
+  }
+
+  async function openEditor() {
+    const s = await fetch("/api/settings", { cache: "no-store" }).then((r) => r.json());
+    $("phone").value = s.phone || "";
+    $("message").value = s.message || "";
+    preview();
+    $("login").hidden = true;
+    $("editor").hidden = false;
+  }
+
+  async function login(pw) {
+    password = pw;
+    await api({ checkOnly: true });
+    try { sessionStorage.setItem("unitek-admin", pw); } catch {}
+    await openEditor();
+  }
+
+  $("loginForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    say($("loginMsg"), "Yoxlanılır...", true);
+    try { await login($("pw").value); }
+    catch (err) { password = ""; say($("loginMsg"), err.message, false); }
+  });
+
+  $("saveForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    $("saveBtn").disabled = true;
+    try {
+      await api({ phone: $("phone").value, message: $("message").value });
+      say($("saveMsg"), "Yadda saxlandı. Saytda dərhal qüvvəyə minir.", true);
+    } catch (err) {
+      say($("saveMsg"), err.message, false);
+    } finally {
+      $("saveBtn").disabled = false;
+    }
+  });
+
+  $("message").addEventListener("input", preview);
+  document.querySelectorAll(".chip").forEach((c) =>
+    c.addEventListener("click", () => {
+      const ta = $("message"), v = c.dataset.v;
+      const a = ta.selectionStart ?? ta.value.length, b = ta.selectionEnd ?? a;
+      ta.value = ta.value.slice(0, a) + v + ta.value.slice(b);
+      ta.focus();
+      ta.selectionStart = ta.selectionEnd = a + v.length;
+      preview();
+    })
+  );
+
+  $("test").addEventListener("click", () => {
+    const phone = $("phone").value.replace(/\D/g, "");
+    window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(fill($("message").value)), "_blank", "noopener");
+  });
+
+  $("logout").addEventListener("click", () => {
+    try { sessionStorage.removeItem("unitek-admin"); } catch {}
+    location.reload();
+  });
+
+  if (password) login(password).catch(() => { password = ""; });
+})();
+</script>
+</body>
+</html>
