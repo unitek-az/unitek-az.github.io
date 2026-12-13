@@ -120,18 +120,6 @@
    "officialUrl": "https://www.unitek-products.com/products/uhub-p5-trio-5gbps-5-port-aluminium-hub-with-dual-hdmi-vga-100w-pd-port"
   },
   {
-   "id": "p10",
-   "sku": "H1315B01",
-   "name": "10-in-1 Individual Switches Hub",
-   "category": "USB Hub və Docking",
-   "price": 75,
-   "images": [
-    "data/img/p10-0.jpg"
-   ],
-   "description": "",
-   "officialUrl": "https://www.unitek-products.com/products/10-in-1-individual-switches-hub?variant=45895264338149"
-  },
-  {
    "id": "p11",
    "sku": "H1319AWH01",
    "name": "4-in-1 Bi-Directional Hub with Detachable Cable",
@@ -158,7 +146,7 @@
   {
    "id": "p13",
    "sku": "H1335AGY01",
-   "name": "HUB S7+ 7-in-1 USB-C Hub With 3 USB-C 10Gbps Ports and 4 USB-A 5 Gbps Ports",
+   "name": "7-in-1 HUB S7+ USB-C Hub With 3 USB-C 10Gbps Ports and 4 USB-A 5 Gbps Ports",
    "category": "USB Hub və Docking",
    "price": 41,
    "images": [
@@ -1011,7 +999,7 @@
    "id": "p84",
    "sku": "D1137AGY01",
    "name": "Docking Station with USB-C Foldable Laptop Stand",
-   "category": "Laptop Stendları",
+   "category": "USB Hub və Docking",
    "price": null,
    "images": [
     "data/img/p84-50tjy.jpg"
@@ -1095,7 +1083,7 @@
    "id": "p91",
    "sku": "OT155SL",
    "name": "Adjustable Laptop Stand, Size: 240*164*4MM",
-   "category": "Laptop Stendları",
+   "category": "Aksesuarlar",
    "price": null,
    "images": [
     "data/img/p91-3wi2c.jpg"
