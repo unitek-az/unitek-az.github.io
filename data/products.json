@@ -74,7 +74,7 @@
   {
    "id": "p6",
    "sku": "V1184A01",
-   "name": "USB-C Wireless HDMI Extender Kit",
+   "name": "Wireless HDMI USB-C  Extender Kit",
    "category": "Perexodniklər",
    "price": 150,
    "images": [
@@ -86,7 +86,7 @@
   {
    "id": "p7",
    "sku": "H1112DGY01",
-   "name": "HUB Q4 4-in-1 10Gbps USB-C Hub with 2 USB-A & 2 USB-C Ports",
+   "name": "4-in-1 HUB Q4 10Gbps USB-C Hub with 2 USB-A & 2 USB-C Ports",
    "category": "USB Hub və Docking",
    "price": 34,
    "images": [
@@ -98,7 +98,7 @@
   {
    "id": "p8",
    "sku": "H1209AGY01",
-   "name": "HUB S7 7-in-1 5Gbps Hub with 7 USB-A Ports",
+   "name": "7-in-1 HUB S7 5Gbps Hub with 7 USB-A Ports",
    "category": "USB Hub və Docking",
    "price": 15,
    "images": [
@@ -110,7 +110,7 @@
   {
    "id": "p9",
    "sku": "D1051A",
-   "name": "HUB P5 Trio 5-in-1 USB-C Hub with MST Triple Monitor and 100W Power Delivery",
+   "name": "5-in-1 HUB P5 Trio USB-C Hub with MST Triple Monitor and 100W Power Delivery",
    "category": "USB Hub və Docking",
    "price": 45,
    "images": [
@@ -134,7 +134,7 @@
   {
    "id": "p11",
    "sku": "H1319AWH01",
-   "name": "Bi-Directional Hub with Detachable Cable",
+   "name": "4-in-1 Bi-Directional Hub with Detachable Cable",
    "category": "USB Hub və Docking",
    "price": 18,
    "images": [
@@ -170,7 +170,7 @@
   {
    "id": "p14",
    "sku": "D1113BGY01",
-   "name": "HUB U11+ 11-in-1 USB-C Hub with Dual Display",
+   "name": "11-in-1 HUB U11 USB-C Hub with Dual Display",
    "category": "USB Hub və Docking",
    "price": 77,
    "images": [
@@ -902,7 +902,7 @@
   {
    "id": "p75",
    "sku": "D1135AGY01",
-   "name": "Universal DisplayLink Triple 4K Docking Station, 15-in-1; Supports MST for Mac M1, PD100W and Dual Card Reader",
+   "name": "15-in-1 Universal DisplayLink Triple 4K Docking Station; Supports MST for Mac M1, PD100W and Dual Card Reader",
    "category": "USB Hub və Docking",
    "price": null,
    "images": [
@@ -1010,7 +1010,7 @@
   {
    "id": "p84",
    "sku": "D1137AGY01",
-   "name": "USB-C Foldable Laptop Stand with Docking Station",
+   "name": "Docking Station with USB-C Foldable Laptop Stand",
    "category": "Laptop Stendları",
    "price": null,
    "images": [
