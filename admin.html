@@ -22,6 +22,7 @@
   textarea{min-height:130px;resize:vertical;line-height:1.5}
   input:focus,textarea:focus{outline:none;border-color:#e34b5b}
   .hint{color:#8792a3;font-size:12.5px;margin-top:6px;line-height:1.5}
+  .hint a{color:#dfe4ec}
   .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
   .chip{border:1px solid #343b49;background:#171c26;color:#dfe4ec;border-radius:30px;padding:6px 11px;font:600 12px "Segoe UI",Arial;cursor:pointer}
   .chip:hover{background:#b51f31;border-color:#e34b5b}
@@ -29,25 +30,47 @@
   button.primary{margin-top:24px;width:100%;border:0;border-radius:11px;padding:14px;background:#b51f31;color:#fff;font:700 15px "Segoe UI",Arial;cursor:pointer}
   button.primary:hover{background:#cf2438}
   button.primary:disabled{opacity:.6;cursor:wait}
-  .msg{margin-top:14px;font-size:14px;min-height:20px}
+  .msg{margin-top:14px;font-size:14px;min-height:20px;line-height:1.5}
   .msg.ok{color:#5fd38d}.msg.err{color:#ff7b89}
-  .row{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+  .row{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px;flex-wrap:wrap}
   .link{background:none;border:0;color:#9ba4b3;font:13px "Segoe UI",Arial;cursor:pointer;padding:0}
   .link:hover{color:#fff}
   [hidden]{display:none!important}
 </style>
 </head>
 <body>
-<header><b>UNITEK</b><span>ADMIN PANEL</span><a href="/">← Sayta qayıt</a></header>
+<header><b>UNITEK</b><span>ADMIN PANEL</span><a href="./">← Sayta qayıt</a></header>
 <main>
-  <section class="panel" id="login">
+  <p class="sub" id="loading">Yüklənir...</p>
+
+  <!-- İlk quraşdırma: GitHub açarı admin şifrəsi ilə şifrələnib repoda saxlanılır -->
+  <section class="panel" id="setup" hidden>
+    <h1>İlk quraşdırma</h1>
+    <p class="sub">Admin paneli ayarları GitHub-a yazır. Bunun üçün bir dəfə GitHub açarını (token) daxil edin və admin şifrəsi seçin. Açar şifrə ilə qorunaraq saxlanılır, sonra yalnız şifrə lazım olacaq.</p>
+    <form id="setupForm">
+      <label for="token">GitHub token</label>
+      <input id="token" type="password" autocomplete="off" placeholder="github_pat_..." required>
+      <div class="hint">Yalnız bu repoya <b>Contents: Read and write</b> icazəsi olan fine-grained token.</div>
+      <label for="newPw">Admin şifrəsi</label>
+      <input id="newPw" type="password" autocomplete="new-password" minlength="10" required>
+      <div class="hint">Ən azı 10 simvol. Uzun və təxmin edilməsi çətin olsun.</div>
+      <label for="newPw2">Şifrəni təkrarlayın</label>
+      <input id="newPw2" type="password" autocomplete="new-password" minlength="10" required>
+      <button class="primary" type="submit" id="setupBtn">Quraşdır</button>
+      <div class="msg" id="setupMsg"></div>
+      <div class="row" id="setupBack" hidden><button type="button" class="link" id="toLogin">← Girişə qayıt</button></div>
+    </form>
+  </section>
+
+  <section class="panel" id="login" hidden>
     <h1>Giriş</h1>
     <p class="sub">WhatsApp nömrəsini və mesajı dəyişmək üçün admin şifrəsini daxil edin.</p>
     <form id="loginForm">
       <label for="pw">Şifrə</label>
       <input id="pw" type="password" autocomplete="current-password" required>
-      <button class="primary" type="submit">Daxil ol</button>
+      <button class="primary" type="submit" id="loginBtn">Daxil ol</button>
       <div class="msg" id="loginMsg"></div>
+      <div class="row"><button type="button" class="link" id="toSetup">Token-in vaxtı bitib? Yenilə</button></div>
     </form>
   </section>
 
@@ -83,6 +106,9 @@
 </main>
 <script>
 (() => {
+  const OWNER = "Kunalbehbud", REPO = "unitek-qiymet-siyahisi", BRANCH = "main";
+  const KEY_PATH = "extra/admin-key.json", SETTINGS_PATH = "extra/settings.json";
+  const ITERATIONS = 310000;
   const $ = (id) => document.getElementById(id);
   const SAMPLE = {
     "{ad}": "Cat 8 Ethernet Cable – 5M",
@@ -90,53 +116,131 @@
     "{qiymet}": "12.00 ₼",
     "{link}": "https://www.unitek-products.com/products/cat-8-ethernet-cable",
   };
-  let password = "";
-  try { password = sessionStorage.getItem("unitek-admin") || ""; } catch {}
+  let token = "", settingsSha = null, keyFile = null;
 
+  // ---- köməkçilər
+  const enc = new TextEncoder(), dec = new TextDecoder();
+  const toB64 = (bytes) => { let s = ""; bytes.forEach((b) => (s += String.fromCharCode(b))); return btoa(s); };
+  const fromB64 = (b64) => Uint8Array.from(atob(b64.replace(/\s/g, "")), (c) => c.charCodeAt(0));
+  const say = (el, text, ok) => { el.textContent = text; el.className = "msg " + (ok ? "ok" : "err"); };
+  const show = (id) => ["loading", "setup", "login", "editor"].forEach((s) => ($(s).hidden = s !== id));
   const fill = (t) => t.replace(/\{ad\}|\{kod\}|\{qiymet\}|\{link\}/g, (m) => SAMPLE[m]);
   const preview = () => { $("preview").textContent = fill($("message").value); };
-  const say = (el, text, ok) => { el.textContent = text; el.className = "msg " + (ok ? "ok" : "err"); };
 
-  async function api(body) {
-    const r = await fetch("/api/settings", {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ password, ...body }),
+  async function deriveKey(password, salt) {
+    const base = await crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey(
+      { name: "PBKDF2", hash: "SHA-256", salt, iterations: ITERATIONS },
+      base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]
+    );
+  }
+  async function encryptToken(tok, password) {
+    const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+    const key = await deriveKey(password, salt);
+    const data = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, enc.encode(tok)));
+    return { v: 1, kdf: "PBKDF2-SHA256", iterations: ITERATIONS, salt: toB64(salt), iv: toB64(iv), data: toB64(data) };
+  }
+  async function decryptToken(file, password) {
+    const key = await deriveKey(password, fromB64(file.salt));
+    const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: fromB64(file.iv) }, key, fromB64(file.data));
+    return dec.decode(plain);
+  }
+
+  async function gh(path, opts = {}, tok = token) {
+    const r = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${path}`, {
+      ...opts,
+      headers: { Accept: "application/vnd.github+json", Authorization: "Bearer " + tok, ...(opts.headers || {}) },
+      cache: "no-store",
     });
-    const data = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(data.error || "Xəta baş verdi (" + r.status + ")");
-    return data;
+    if (r.status === 401) throw new Error("GitHub token etibarsızdır və ya vaxtı bitib. \"Yenilə\" ilə yeni token daxil edin.");
+    if (r.status === 403) throw new Error("Token-in bu repoya yazmaq icazəsi yoxdur (Contents: Read and write lazımdır).");
+    if (r.status === 404 && opts.method !== "PUT") return null;
+    if (!r.ok) throw new Error("GitHub xətası (" + r.status + ")");
+    return r.json();
+  }
+  const readFile = async (path, tok) => {
+    const f = await gh(path + "?ref=" + BRANCH, {}, tok);
+    return f && { sha: f.sha, text: dec.decode(fromB64(f.content)) };
+  };
+  const writeFile = (path, text, sha, message, tok) =>
+    gh(path, {
+      method: "PUT",
+      body: JSON.stringify({ message, content: toB64(enc.encode(text)), branch: BRANCH, ...(sha ? { sha } : {}) }),
+    }, tok);
+
+  // ---- başlanğıc
+  async function start() {
+    try {
+      const r = await fetch(new URL(KEY_PATH, document.baseURI).href + "?t=" + Date.now(), { cache: "no-store" });
+      keyFile = r.ok ? await r.json() : null;
+    } catch { keyFile = null; }
+    if (keyFile) { show("login"); $("pw").focus(); }
+    else { show("setup"); }
   }
 
-  async function openEditor() {
-    const s = await fetch("/api/settings", { cache: "no-store" }).then((r) => r.json());
-    $("phone").value = s.phone || "";
-    $("message").value = s.message || "";
-    preview();
-    $("login").hidden = true;
-    $("editor").hidden = false;
-  }
-
-  async function login(pw) {
-    password = pw;
-    await api({ checkOnly: true });
-    try { sessionStorage.setItem("unitek-admin", pw); } catch {}
-    await openEditor();
-  }
+  $("setupForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const tok = $("token").value.trim(), pw = $("newPw").value;
+    if (pw !== $("newPw2").value) return say($("setupMsg"), "Şifrələr eyni deyil.", false);
+    if (pw.length < 10) return say($("setupMsg"), "Şifrə ən azı 10 simvol olmalıdır.", false);
+    $("setupBtn").disabled = true;
+    say($("setupMsg"), "Yoxlanılır...", true);
+    try {
+      const old = await readFile(KEY_PATH, tok); // həm token-i yoxlayır, həm köhnə faylın sha-sını verir
+      const file = await encryptToken(tok, pw);
+      await writeFile(KEY_PATH, JSON.stringify(file, null, 2) + "\n", old && old.sha, "Admin açarı yeniləndi", tok);
+      keyFile = file;
+      token = tok;
+      $("token").value = $("newPw").value = $("newPw2").value = "";
+      await openEditor();
+      say($("saveMsg"), "Quraşdırma tamamlandı. Növbəti dəfə yalnız şifrə lazım olacaq.", true);
+    } catch (err) {
+      say($("setupMsg"), err.message, false);
+    } finally {
+      $("setupBtn").disabled = false;
+    }
+  });
 
   $("loginForm").addEventListener("submit", async (e) => {
     e.preventDefault();
+    $("loginBtn").disabled = true;
     say($("loginMsg"), "Yoxlanılır...", true);
-    try { await login($("pw").value); }
-    catch (err) { password = ""; say($("loginMsg"), err.message, false); }
+    try {
+      try { token = await decryptToken(keyFile, $("pw").value); }
+      catch { throw new Error("Şifrə yanlışdır."); }
+      $("pw").value = "";
+      await openEditor();
+    } catch (err) {
+      token = "";
+      say($("loginMsg"), err.message, false);
+    } finally {
+      $("loginBtn").disabled = false;
+    }
   });
+
+  async function openEditor() {
+    const f = await readFile(SETTINGS_PATH);
+    const s = f ? JSON.parse(f.text) : {};
+    settingsSha = f && f.sha;
+    $("phone").value = s.phone || "";
+    $("message").value = s.message || "";
+    preview();
+    show("editor");
+  }
 
   $("saveForm").addEventListener("submit", async (e) => {
     e.preventDefault();
+    const phone = $("phone").value.replace(/\D/g, ""), message = $("message").value.trim();
+    if (phone && (phone.length < 9 || phone.length > 15)) return say($("saveMsg"), "Nömrə düzgün deyil.", false);
+    if (!message) return say($("saveMsg"), "Mesaj boş ola bilməz.", false);
     $("saveBtn").disabled = true;
+    say($("saveMsg"), "Yadda saxlanılır...", true);
     try {
-      await api({ phone: $("phone").value, message: $("message").value });
-      say($("saveMsg"), "Yadda saxlandı. Saytda dərhal qüvvəyə minir.", true);
+      const text = JSON.stringify({ phone, message }, null, 2) + "\n";
+      const res = await writeFile(SETTINGS_PATH, text, settingsSha, "WhatsApp ayarları yeniləndi");
+      settingsSha = res.content.sha;
+      $("phone").value = phone;
+      say($("saveMsg"), "Yadda saxlandı. Saytda 1-2 dəqiqəyə görünəcək.", true);
     } catch (err) {
       say($("saveMsg"), err.message, false);
     } finally {
@@ -155,18 +259,15 @@
       preview();
     })
   );
-
   $("test").addEventListener("click", () => {
     const phone = $("phone").value.replace(/\D/g, "");
     window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(fill($("message").value)), "_blank", "noopener");
   });
+  $("logout").addEventListener("click", () => { token = ""; location.reload(); });
+  $("toSetup").addEventListener("click", () => { show("setup"); $("setupBack").hidden = false; });
+  $("toLogin").addEventListener("click", () => show("login"));
 
-  $("logout").addEventListener("click", () => {
-    try { sessionStorage.removeItem("unitek-admin"); } catch {}
-    location.reload();
-  });
-
-  if (password) login(password).catch(() => { password = ""; });
+  start();
 })();
 </script>
 </body>

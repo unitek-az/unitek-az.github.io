@@ -113,9 +113,10 @@
     highlightFromHash();
     window.addEventListener("hashchange", highlightFromHash);
 
+    const url = (p) => new URL(p, document.baseURI).href;
     const [s, l] = await Promise.allSettled([
-      fetch("/api/settings", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)),
-      fetch("/extra/product-links.json").then((r) => (r.ok ? r.json() : null)),
+      fetch(url("extra/settings.json?t=" + Date.now()), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)),
+      fetch(url("extra/product-links.json")).then((r) => (r.ok ? r.json() : null)),
     ]);
     if (s.status === "fulfilled" && s.value) settings = { ...DEFAULTS, ...s.value };
     if (l.status === "fulfilled" && l.value) links = l.value;
