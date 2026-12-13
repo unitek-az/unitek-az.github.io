@@ -2,9 +2,9 @@
 
 UNITEK məhsullarının premium qiymət siyahısı. Sayt GitHub Pages ilə avtomatik yayımlanır.
 
-**Sayt:** https://kunalbehbud.github.io/unitek-qiymet-siyahisi/
+**Sayt:** https://unitek-az.github.io/
 
-**Admin panel:** https://kunalbehbud.github.io/unitek-qiymet-siyahisi/admin.html
+**Admin panel:** https://unitek-az.github.io/admin.html
 
 ## Necə yenilənir?
 
