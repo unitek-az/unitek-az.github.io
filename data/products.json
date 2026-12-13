@@ -4,13 +4,48 @@
   "Şəbəkə Kabelləri (Patch Cord)",
   "Kabellər",
   "Perexodniklər",
-  "Yaddaş cihazları",
+  "External Box",
   "Mouse & Klaviatura",
   "Aksesuarlar",
-  "Laptop Stendları",
   "Adapter Başlıqları"
  ],
  "products": [
+  {
+   "id": "pmxmh6cdswg",
+   "sku": "V1132A01",
+   "name": "4K HDMI Splitter 1 In 8 Out",
+   "category": "USB Hub və Docking",
+   "price": null,
+   "images": [
+    "data/img/pmxmh6cdswg-qskcj.jpg"
+   ],
+   "description": "",
+   "officialUrl": ""
+  },
+  {
+   "id": "pmxmh4dj5nq",
+   "sku": "C11091AGY01",
+   "name": "Ultra Stream 8K HDMI Extension Cable",
+   "category": "USB Hub və Docking",
+   "price": null,
+   "images": [
+    "data/img/pmxmh4dj5nq-rt2ue.jpg"
+   ],
+   "description": "",
+   "officialUrl": ""
+  },
+  {
+   "id": "pmxmh0l4ge5",
+   "sku": "S1242AGY01",
+   "name": "SolidForce Reefer TurboCool USB4 40Gbps M.2 SSD Enclosure with Cooling Fan",
+   "category": "External Box",
+   "price": null,
+   "images": [
+    "data/img/pmxmh0l4ge5-lvdsd.jpg"
+   ],
+   "description": "",
+   "officialUrl": ""
+  },
   {
    "id": "p1",
    "sku": "D1092A",
@@ -495,7 +530,7 @@
    "id": "p42",
    "sku": "Y-3036",
    "name": "DiskGuard Raiden 2.5\" SATA III HDD/SSD Hard Disk Enclosure",
-   "category": "Yaddaş cihazları",
+   "category": "External Box",
    "price": 19,
    "images": [
     "data/img/p42-0.jpg"
@@ -507,7 +542,7 @@
    "id": "p43",
    "sku": "Y-3036A",
    "name": "DiskGuard Raiden 2.5\" USB-C to SATA III HDD/SSD Enclosure",
-   "category": "Yaddaş cihazları",
+   "category": "External Box",
    "price": 20,
    "images": [
     "data/img/p43-0.jpg"
@@ -519,7 +554,7 @@
    "id": "p44",
    "sku": "Y-3035",
    "name": "DiskGuard Raiden SATA III 2.5\"/3.5\" HDD/SSD Hard Disk Enclosure",
-   "category": "Yaddaş cihazları",
+   "category": "External Box",
    "price": 35,
    "images": [
     "data/img/p44-0.jpg"
@@ -531,7 +566,7 @@
    "id": "p45",
    "sku": "S1251AGY01",
    "name": "SolidForce Smart Anti-loss M.2 SSD Enclosure",
-   "category": "Yaddaş cihazları",
+   "category": "External Box",
    "price": 45,
    "images": [
     "data/img/p45-0.jpg"
@@ -543,7 +578,7 @@
    "id": "p46",
    "sku": "S1229CBK01",
    "name": "M.2 NVMe & SATA SSD Enclosure",
-   "category": "Yaddaş cihazları",
+   "category": "External Box",
    "price": 60,
    "images": [
     "data/img/p46-0.jpg"
