@@ -6,7 +6,9 @@
   "USB Hub və Docking",
   "Yaddaş cihazları",
   "Mouse & Klaviatura",
-  "Aksesuarlar"
+  "Aksesuarlar",
+  "Laptop Stendları",
+  "Adapter Başlıqları"
  ],
  "products": [
   {
@@ -856,7 +858,7 @@
    "category": "Perexodniklər",
    "price": 9,
    "images": [
-    "data/img/p71-0.jpg"
+    "data/img/p71-7zw4j.jpg"
    ],
    "description": "",
    "officialUrl": "https://www.unitek-products.com/products/rj45-cat-6-pass-through-connector"
@@ -1009,7 +1011,7 @@
    "id": "p84",
    "sku": "D1137AGY01",
    "name": "USB-C Foldable Laptop Stand with Docking Station",
-   "category": "Aksesuarlar",
+   "category": "Laptop Stendları",
    "price": null,
    "images": [
     "data/img/p84-50tjy.jpg"
@@ -1093,7 +1095,7 @@
    "id": "p91",
    "sku": "OT155SL",
    "name": "Adjustable Laptop Stand, Size: 240*164*4MM",
-   "category": "Aksesuarlar",
+   "category": "Laptop Stendları",
    "price": null,
    "images": [
     "data/img/p91-3wi2c.jpg"
@@ -1105,7 +1107,7 @@
    "id": "p92",
    "sku": "P1128ABK01-EU",
    "name": "EU 20W 2-Port Wall Charger",
-   "category": "Aksesuarlar",
+   "category": "Adapter Başlıqları",
    "price": null,
    "images": [
     "data/img/p92-0heev.jpg"
@@ -1129,7 +1131,7 @@
    "id": "p94",
    "sku": "P1129ABK01-EU",
    "name": "EU 45W 2-Port GaN USB C Charger (C1&C2 20W+20W)",
-   "category": "Aksesuarlar",
+   "category": "Adapter Başlıqları",
    "price": null,
    "images": [
     "data/img/p94-q50gt.jpg"
@@ -1141,7 +1143,7 @@
    "id": "p95",
    "sku": "P1130ABK01-EU",
    "name": "EU 2C+1A 65W MAX GAN Smart Charging Station (C1 47W+C2&A1 15W)",
-   "category": "Aksesuarlar",
+   "category": "Adapter Başlıqları",
    "price": null,
    "images": [
     "data/img/p95-hilqs.jpg"
@@ -1153,7 +1155,7 @@
    "id": "p96",
    "sku": "P1131ABK01-EU",
    "name": "EU 3C+1A 100W MAX GAN Smart Charging Station",
-   "category": "Aksesuarlar",
+   "category": "Adapter Başlıqları",
    "price": null,
    "images": [
     "data/img/p96-97fnv.jpg"
