@@ -15,7 +15,7 @@
    "sku": "V1132A01",
    "name": "4K HDMI Splitter 1 In 8 Out",
    "category": "USB Hub və Docking",
-   "price": null,
+   "price": 0.01,
    "images": [
     "data/img/pmxmh6cdswg-qskcj.jpg"
    ],
@@ -27,7 +27,7 @@
    "sku": "C11091AGY01",
    "name": "Ultra Stream 8K HDMI Extension Cable",
    "category": "Kabellər",
-   "price": null,
+   "price": 12,
    "images": [
     "data/img/pmxmh4dj5nq-rt2ue.jpg"
    ],
@@ -39,7 +39,7 @@
    "sku": "S1242AGY01",
    "name": "SolidForce Reefer TurboCool USB4 40Gbps M.2 SSD Enclosure with Cooling Fan",
    "category": "External Box",
-   "price": null,
+   "price": 0.01,
    "images": [
     "data/img/pmxmh0l4ge5-lvdsd.jpg"
    ],
@@ -51,7 +51,7 @@
    "sku": "D1092A",
    "name": "9-in-1 USB-C Keyboard Hub",
    "category": "USB Hub və Docking",
-   "price": 120,
+   "price": 165,
    "images": [
     "data/img/p1-0.jpg"
    ],
@@ -63,7 +63,7 @@
    "sku": "H1314A01-EU",
    "name": "7-in-1 Individual Switches Hub",
    "category": "USB Hub və Docking",
-   "price": 50,
+   "price": 66,
    "images": [
     "data/img/p2-0.jpg"
    ],
@@ -75,7 +75,7 @@
    "sku": "T1037A01",
    "name": "5-in-1 External Optical Drive with USB Hub",
    "category": "USB Hub və Docking",
-   "price": 60,
+   "price": 49.5,
    "images": [
     "data/img/p3-0.jpg"
    ],
@@ -86,8 +86,8 @@
    "id": "p4",
    "sku": "Y-1096",
    "name": "SmartLink Manta USB 3.0 to 2.5\" SATA III Adapter",
-   "category": "Perexodniklər",
-   "price": 14,
+   "category": "External Box",
+   "price": 15,
    "images": [
     "data/img/p4-0.jpg"
    ],
@@ -99,7 +99,7 @@
    "sku": "V1183A01",
    "name": "Wireless HDMI Transmitter & Receiver Kit",
    "category": "Perexodniklər",
-   "price": 180,
+   "price": 160,
    "images": [
     "data/img/p5-0.jpg"
    ],
@@ -111,7 +111,7 @@
    "sku": "V1184A01",
    "name": "Wireless HDMI USB-C  Extender Kit",
    "category": "Perexodniklər",
-   "price": 150,
+   "price": 130,
    "images": [
     "data/img/p6-0.jpg"
    ],
@@ -123,7 +123,7 @@
    "sku": "H1112DGY01",
    "name": "4-in-1 HUB Q4 10Gbps USB-C Hub with 2 USB-A & 2 USB-C Ports",
    "category": "USB Hub və Docking",
-   "price": 34,
+   "price": 41.5,
    "images": [
     "data/img/p7-0.jpg"
    ],
@@ -147,7 +147,7 @@
    "sku": "D1051A",
    "name": "5-in-1 HUB P5 Trio USB-C Hub with MST Triple Monitor and 100W Power Delivery",
    "category": "USB Hub və Docking",
-   "price": 45,
+   "price": 56,
    "images": [
     "data/img/p9-0.jpg"
    ],
@@ -159,7 +159,7 @@
    "sku": "H1319AWH01",
    "name": "4-in-1 Bi-Directional Hub with Detachable Cable",
    "category": "USB Hub və Docking",
-   "price": 18,
+   "price": 21,
    "images": [
     "data/img/p11-0.jpg"
    ],
@@ -183,7 +183,7 @@
    "sku": "H1335AGY01",
    "name": "7-in-1 HUB S7+ USB-C Hub With 3 USB-C 10Gbps Ports and 4 USB-A 5 Gbps Ports",
    "category": "USB Hub və Docking",
-   "price": 41,
+   "price": 52,
    "images": [
     "data/img/p13-0.jpg"
    ],
@@ -219,7 +219,7 @@
    "sku": "V1112ABK01",
    "name": "VGA to HDMI Adapter",
    "category": "Perexodniklər",
-   "price": 15,
+   "price": 18,
    "images": [
     "data/img/p16-0.jpg"
    ],
@@ -230,7 +230,7 @@
    "id": "p17",
    "sku": "Y-1096A",
    "name": "SmartLink Manta C USB-C to 2.5\" SATA III Adapter",
-   "category": "Perexodniklər",
+   "category": "External Box",
    "price": 15,
    "images": [
     "data/img/p17-0.jpg"
@@ -279,7 +279,7 @@
    "sku": "V1610A01",
    "name": "DisplayPort 1.4 to HDMI 8K Cable",
    "category": "Kabellər",
-   "price": 35,
+   "price": 45,
    "images": [
     "data/img/p21-0.jpg"
    ],
@@ -291,7 +291,7 @@
    "sku": "V1608A",
    "name": "DP 1.2 to HDMI 4K Cable 1.8M",
    "category": "Kabellər",
-   "price": 19,
+   "price": 20.2,
    "images": [
     "data/img/p22-0.jpg"
    ],
@@ -303,7 +303,7 @@
    "sku": "Y-5118CA",
    "name": "DisplayPort to HDMI 1080P Full HD Cable",
    "category": "Kabellər",
-   "price": 12,
+   "price": 19.5,
    "images": [
     "data/img/p23-0.jpg"
    ],
@@ -363,7 +363,7 @@
    "sku": "C11079BK",
    "name": "4K@60Hz HDMI Cable – 3M",
    "category": "Kabellər",
-   "price": 8,
+   "price": 9.5,
    "images": [
     "data/img/p28-0.jpg"
    ],
@@ -375,7 +375,7 @@
    "sku": "C11079BK",
    "name": "4K@60Hz HDMI Cable – 5M",
    "category": "Kabellər",
-   "price": 10,
+   "price": 11.8,
    "images": [
     "data/img/p29-0.jpg"
    ],
@@ -387,7 +387,7 @@
    "sku": "C11079BK",
    "name": "4K@60Hz HDMI Cable – 10M",
    "category": "Kabellər",
-   "price": 20,
+   "price": 21.5,
    "images": [
     "data/img/p30-0.jpg"
    ],
@@ -399,7 +399,7 @@
    "sku": "C11079BK",
    "name": "4K@60Hz HDMI Cable – 15M",
    "category": "Kabellər",
-   "price": 30,
+   "price": 41,
    "images": [
     "data/img/p31-0.jpg"
    ],
@@ -411,7 +411,7 @@
    "sku": "C11079BK",
    "name": "4K@60Hz HDMI Cable – 20M",
    "category": "Kabellər",
-   "price": 40,
+   "price": 50.8,
    "images": [
     "data/img/p32-0.jpg"
    ],
@@ -483,7 +483,7 @@
    "sku": "Y-C4001GBK2",
    "name": "USB 2.0 to USB-B Cable – 2M",
    "category": "Kabellər",
-   "price": 2.5,
+   "price": 2.7,
    "images": [
     "data/img/p38-0.jpg"
    ],
@@ -507,7 +507,7 @@
    "sku": "Y-C421GBK2",
    "name": "USB 2.0 to USB-B Cable – 5M",
    "category": "Kabellər",
-   "price": 5,
+   "price": 6.5,
    "images": [
     "data/img/p40-0.jpg"
    ],
@@ -519,7 +519,7 @@
    "sku": "Y-C137M",
    "name": "4K 60Hz High Speed HDMI Cable – 1.5M",
    "category": "Kabellər",
-   "price": 5,
+   "price": 8.3,
    "images": [
     "data/img/p41-0.jpg"
    ],
@@ -531,7 +531,7 @@
    "sku": "Y-3036",
    "name": "DiskGuard Raiden 2.5\" SATA III HDD/SSD Hard Disk Enclosure",
    "category": "External Box",
-   "price": 19,
+   "price": 16.8,
    "images": [
     "data/img/p42-0.jpg"
    ],
@@ -543,7 +543,7 @@
    "sku": "Y-3036A",
    "name": "DiskGuard Raiden 2.5\" USB-C to SATA III HDD/SSD Enclosure",
    "category": "External Box",
-   "price": 20,
+   "price": 15.7,
    "images": [
     "data/img/p43-0.jpg"
    ],
@@ -555,7 +555,7 @@
    "sku": "Y-3035",
    "name": "DiskGuard Raiden SATA III 2.5\"/3.5\" HDD/SSD Hard Disk Enclosure",
    "category": "External Box",
-   "price": 35,
+   "price": 51,
    "images": [
     "data/img/p44-0.jpg"
    ],
@@ -567,7 +567,7 @@
    "sku": "S1251AGY01",
    "name": "SolidForce Smart Anti-loss M.2 SSD Enclosure",
    "category": "External Box",
-   "price": 45,
+   "price": 55.85,
    "images": [
     "data/img/p45-0.jpg"
    ],
@@ -579,7 +579,7 @@
    "sku": "S1229CBK01",
    "name": "M.2 NVMe & SATA SSD Enclosure",
    "category": "External Box",
-   "price": 60,
+   "price": 67,
    "images": [
     "data/img/p46-0.jpg"
    ],
@@ -603,7 +603,7 @@
    "sku": "T060AGY01",
    "name": "SlimTrack 2.4GHz Wireless Optical Mouse",
    "category": "Mouse & Klaviatura",
-   "price": 10,
+   "price": 10.2,
    "images": [
     "data/img/p48-0.jpg"
    ],
@@ -615,7 +615,7 @@
    "sku": "T052AGY01",
    "name": "SlimTap Ultra Light Wired Keyboard with 104 keys",
    "category": "Mouse & Klaviatura",
-   "price": 26,
+   "price": 34.9,
    "images": [
     "data/img/p49-0.jpg"
    ],
@@ -627,7 +627,7 @@
    "sku": "T060BGY01",
    "name": "SlimTrack Wired Optical Mouse",
    "category": "Mouse & Klaviatura",
-   "price": 7,
+   "price": 7.5,
    "images": [
     "data/img/p50-0.jpg"
    ],
@@ -639,7 +639,7 @@
    "sku": "Y-C809ABL",
    "name": "Cat 6 UTP RJ45 Ethernet Cable – 1M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 2,
+   "price": 2.1,
    "images": [
     "data/img/p51-0.jpg"
    ],
@@ -663,7 +663,7 @@
    "sku": "Y-C811ABL",
    "name": "Cat 6 UTP RJ45 Ethernet Cable – 3M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 3.3,
+   "price": 3.4,
    "images": [
     "data/img/p53-0.jpg"
    ],
@@ -675,7 +675,7 @@
    "sku": "Y-C812ABL",
    "name": "Cat 6 UTP RJ45 Ethernet Cable – 5M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 4.2,
+   "price": 4.8,
    "images": [
     "data/img/p54-0.jpg"
    ],
@@ -687,7 +687,7 @@
    "sku": "C1808HBK",
    "name": "Cat 7 SFTP RJ45 Ethernet Cable – 0.5M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 3,
+   "price": 3.7,
    "images": [
     "data/img/p55-0.jpg"
    ],
@@ -699,7 +699,7 @@
    "sku": "C1810HBK",
    "name": "Cat 7 SFTP RJ45 Ethernet Cable – 2M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 4.5,
+   "price": 4.9,
    "images": [
     "data/img/p56-0.jpg"
    ],
@@ -711,7 +711,7 @@
    "sku": "C1811HBK",
    "name": "Cat 7 SFTP RJ45 Ethernet Cable – 3M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 5,
+   "price": 6.1,
    "images": [
     "data/img/p57-0.jpg"
    ],
@@ -723,7 +723,7 @@
    "sku": "C1812HBK",
    "name": "Cat 7 SFTP RJ45 Ethernet Cable – 5M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 7,
+   "price": 8.5,
    "images": [
     "data/img/p58-0.jpg"
    ],
@@ -735,7 +735,7 @@
    "sku": "C1813HBK",
    "name": "Cat 7 SFTP RJ45 Ethernet Cable – 10M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 13,
+   "price": 13.8,
    "images": [
     "data/img/p59-0.jpg"
    ],
@@ -747,7 +747,7 @@
    "sku": "C1814HBK",
    "name": "Cat 7 SFTP RJ45 Ethernet Cable – 15M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 17,
+   "price": 19.3,
    "images": [
     "data/img/p60-0.jpg"
    ],
@@ -759,7 +759,7 @@
    "sku": "C1815HBK",
    "name": "Cat 7 SFTP RJ45 Ethernet Cable – 20M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 20,
+   "price": 24.2,
    "images": [
     "data/img/p61-0.jpg"
    ],
@@ -771,7 +771,7 @@
    "sku": "C18149AGY03",
    "name": "Cat 8 Ethernet Cable – 1M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 6,
+   "price": 6.9,
    "images": [
     "data/img/p62-0.jpg"
    ],
@@ -783,7 +783,7 @@
    "sku": "C18149AGY03",
    "name": "Cat 8 Ethernet Cable – 1.5M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 6.5,
+   "price": 7.8,
    "images": [
     "data/img/p63-0.jpg"
    ],
@@ -795,7 +795,7 @@
    "sku": "C18149AGY03",
    "name": "Cat 8 Ethernet Cable – 2M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 7,
+   "price": 8.6,
    "images": [
     "data/img/p64-0.jpg"
    ],
@@ -807,7 +807,7 @@
    "sku": "C18149AGY03",
    "name": "Cat 8 Ethernet Cable – 3M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 9,
+   "price": 10.2,
    "images": [
     "data/img/p65-0.jpg"
    ],
@@ -819,7 +819,7 @@
    "sku": "C18149AGY03",
    "name": "Cat 8 Ethernet Cable – 5M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 11,
+   "price": 13.5,
    "images": [
     "data/img/p66-0.jpg"
    ],
@@ -831,7 +831,7 @@
    "sku": "C18149AGY03",
    "name": "Cat 8 Ethernet Cable – 8M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 15,
+   "price": 18.4,
    "images": [
     "data/img/p67-0.jpg"
    ],
@@ -843,7 +843,7 @@
    "sku": "C18149AGY03",
    "name": "Cat 8 Ethernet Cable – 10M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 20,
+   "price": 22,
    "images": [
     "data/img/p68-0.jpg"
    ],
@@ -855,7 +855,7 @@
    "sku": "C18149AGY03",
    "name": "Cat 8 Ethernet Cable – 15M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 25,
+   "price": 30,
    "images": [
     "data/img/p69-0.jpg"
    ],
@@ -867,7 +867,7 @@
    "sku": "C18149AGY03",
    "name": "Cat 8 Ethernet Cable – 20M",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 35,
+   "price": 38.4,
    "images": [
     "data/img/p70-0.jpg"
    ],
@@ -903,7 +903,7 @@
    "sku": "OT140AGY01",
    "name": "Network Ethernet Cable Tester",
    "category": "Şəbəkə Kabelləri (Patch Cord)",
-   "price": 20,
+   "price": 15,
    "images": [
     "data/img/p73-0.jpg"
    ],
@@ -915,7 +915,7 @@
    "sku": "V1441AGY01",
    "name": "Type-C to DP & DP to Type-C Bi-directional Cable",
    "category": "Kabellər",
-   "price": null,
+   "price": 33.5,
    "images": [
     "data/img/p74-3226g.jpg"
    ],
@@ -927,7 +927,7 @@
    "sku": "D1135AGY01",
    "name": "15-in-1 Universal DisplayLink Triple 4K Docking Station; Supports MST for Mac M1, PD100W and Dual Card Reader",
    "category": "USB Hub və Docking",
-   "price": null,
+   "price": 299,
    "images": [
     "data/img/p75-h3yld.jpg"
    ],
@@ -939,7 +939,7 @@
    "sku": "D1120A01",
    "name": "6-in-1 USB-C 10Gbps Hub",
    "category": "USB Hub və Docking",
-   "price": null,
+   "price": 105,
    "images": [
     "data/img/p76-qa60n.jpg"
    ],
@@ -951,7 +951,7 @@
    "sku": "D1104A01",
    "name": "13-in-1 USB-C 10Gbps Universal Docking Station",
    "category": "USB Hub və Docking",
-   "price": null,
+   "price": 218,
    "images": [
     "data/img/p77-8pmqi.jpg"
    ],
@@ -963,7 +963,7 @@
    "sku": "V1404BGY01",
    "name": "USB-C to Dual HDMI 4K Adapter",
    "category": "Perexodniklər",
-   "price": null,
+   "price": 60,
    "images": [
     "data/img/p78-d416e.jpg"
    ],
@@ -975,7 +975,7 @@
    "sku": "V1404A",
    "name": "USB-C to Dual DP1.4 8K Adapter with MST",
    "category": "Perexodniklər",
-   "price": null,
+   "price": 62,
    "images": [
     "data/img/p79-v61gt.jpg"
    ],
@@ -987,7 +987,7 @@
    "sku": "Y-3465AGY01",
    "name": "USB-C/A to Gigabit Ethernet Adapter",
    "category": "Perexodniklər",
-   "price": null,
+   "price": 25,
    "images": [
     "data/img/p80-uobx6.jpg"
    ],
@@ -999,7 +999,7 @@
    "sku": "D1106AGY01",
    "name": "USB Type-C 10Gbps Dual Host Switch Functional Universal Docking Station",
    "category": "USB Hub və Docking",
-   "price": null,
+   "price": 180,
    "images": [
     "data/img/p81-g3me5.jpg"
    ],
@@ -1011,7 +1011,7 @@
    "sku": "D1113A",
    "name": "9-in-1 USB-C 5Gbps Hub",
    "category": "USB Hub və Docking",
-   "price": null,
+   "price": 51.8,
    "images": [
     "data/img/p82-0uj1n.jpg"
    ],
@@ -1023,7 +1023,7 @@
    "sku": "D1113CGY01",
    "name": "6-in-1 USB-C HUB (USB3.0*3+HDMI+RJ45+PD3.0)",
    "category": "USB Hub və Docking",
-   "price": null,
+   "price": 35.5,
    "images": [
     "data/img/p83-2m3um.jpg"
    ],
@@ -1035,7 +1035,7 @@
    "sku": "D1137AGY01",
    "name": "Docking Station with USB-C Foldable Laptop Stand",
    "category": "USB Hub və Docking",
-   "price": null,
+   "price": 67,
    "images": [
     "data/img/p84-50tjy.jpg"
    ],
@@ -1047,7 +1047,7 @@
    "sku": "V1423A",
    "name": "1.8M USB-C to HDMI Adapter Cable",
    "category": "Kabellər",
-   "price": null,
+   "price": 27,
    "images": [
     "data/img/p85-qufam.jpg"
    ],
@@ -1059,7 +1059,7 @@
    "sku": "V1416B",
    "name": "USB-C to HDMI 2.1 8K60Hz (4K120Hz) Adapter",
    "category": "Perexodniklər",
-   "price": null,
+   "price": 36,
    "images": [
     "data/img/p86-6312q.jpg"
    ],
@@ -1071,7 +1071,7 @@
    "sku": "V1415A",
    "name": "USB-C to DP1.4 8K 60Hz Adapter",
    "category": "Perexodniklər",
-   "price": null,
+   "price": 20,
    "images": [
     "data/img/p87-xiidz.jpg"
    ],
@@ -1095,7 +1095,7 @@
    "sku": "H1340BGY01",
    "name": "4-IN-1 USB-C/A Hub (USB-A 3.0*4)",
    "category": "USB Hub və Docking",
-   "price": null,
+   "price": 18.4,
    "images": [
     "data/img/p89-v7f8h.jpg"
    ],
@@ -1107,7 +1107,7 @@
    "sku": "H1315B01-EU",
    "name": "10-in-1 USB-C 5Gbps Hub with Power Switch, 12V 3A EU Power Adapter",
    "category": "USB Hub və Docking",
-   "price": null,
+   "price": 93,
    "images": [
     "data/img/p90-6fmse.jpg"
    ],
@@ -1119,7 +1119,7 @@
    "sku": "OT155SL",
    "name": "Adjustable Laptop Stand, Size: 240*164*4MM",
    "category": "Aksesuarlar",
-   "price": null,
+   "price": 17.5,
    "images": [
     "data/img/p91-3wi2c.jpg"
    ],
@@ -1131,7 +1131,7 @@
    "sku": "P1128ABK01-EU",
    "name": "EU 20W 2-Port Wall Charger",
    "category": "Adapter Başlıqları",
-   "price": null,
+   "price": 12.5,
    "images": [
     "data/img/p92-0heev.jpg"
    ],
@@ -1143,7 +1143,7 @@
    "sku": "C14158ABK01-3M",
    "name": "3M USB2.0 60W CM/CM Cable",
    "category": "Kabellər",
-   "price": null,
+   "price": 11.5,
    "images": [
     "data/img/p93-a7mk0.jpg"
    ],
@@ -1155,7 +1155,7 @@
    "sku": "P1129ABK01-EU",
    "name": "EU 45W 2-Port GaN USB C Charger (C1&C2 20W+20W)",
    "category": "Adapter Başlıqları",
-   "price": null,
+   "price": 24.75,
    "images": [
     "data/img/p94-q50gt.jpg"
    ],
@@ -1167,7 +1167,7 @@
    "sku": "P1130ABK01-EU",
    "name": "EU 2C+1A 65W MAX GAN Smart Charging Station (C1 47W+C2&A1 15W)",
    "category": "Adapter Başlıqları",
-   "price": null,
+   "price": 33.4,
    "images": [
     "data/img/p95-hilqs.jpg"
    ],
@@ -1179,7 +1179,7 @@
    "sku": "P1131ABK01-EU",
    "name": "EU 3C+1A 100W MAX GAN Smart Charging Station",
    "category": "Adapter Başlıqları",
-   "price": null,
+   "price": 82.5,
    "images": [
     "data/img/p96-97fnv.jpg"
    ],
@@ -1191,7 +1191,7 @@
    "sku": "C11086GY01-3M",
    "name": "3M HDMI 2.1 Male to Male Cable 8K60Hz, Copper Clad Steel",
    "category": "Kabellər",
-   "price": null,
+   "price": 9.5,
    "images": [
     "data/img/p100-h06hd.jpg"
    ],
@@ -1203,7 +1203,7 @@
    "sku": "C11086GY01-5M",
    "name": "5M HDMI 2.1 Male to Male Cable 8K60Hz, Copper Clad Steel",
    "category": "Kabellər",
-   "price": null,
+   "price": 15.2,
    "images": [
     "data/img/p101-ymyb2.jpg"
    ],
@@ -1215,7 +1215,7 @@
    "sku": "Y-A025CGY",
    "name": "5Gbps USB-C to USB-A Adapter",
    "category": "Perexodniklər",
-   "price": null,
+   "price": 3.3,
    "images": [
     "data/img/p102-vykoq.jpg"
    ],
@@ -1227,7 +1227,7 @@
    "sku": "A1049ABK01",
    "name": "10Gbps USB-A to USB-C Adapter, High-Speed Data Sync & 3A Fast Charging Type A to C Converter",
    "category": "Perexodniklər",
-   "price": null,
+   "price": 7,
    "images": [
     "data/img/p103-xhr7j.jpg"
    ],
@@ -1239,7 +1239,7 @@
    "sku": "Y-6332",
    "name": "DisplayPort to HDMI Adapter (Support 4K)",
    "category": "Perexodniklər",
-   "price": null,
+   "price": 12.5,
    "images": [
     "data/img/p104-kyciy.jpg"
    ],
@@ -1251,7 +1251,7 @@
    "sku": "U1343AGY01",
    "name": "USB C to 5Gbps Ethernet Adapter",
    "category": "Perexodniklər",
-   "price": null,
+   "price": 48.5,
    "images": [
     "data/img/p105-cxt1r.jpg"
    ],
