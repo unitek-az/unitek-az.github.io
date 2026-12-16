@@ -338,7 +338,7 @@
    "id": "p26",
    "sku": "A1026BK",
    "name": "RJ45 Coupler Ethernet Connector",
-   "category": "Perexodniklər",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
    "price": 3,
    "images": [
     "data/img/p26-x4gsj.jpg"
@@ -878,7 +878,7 @@
    "id": "p71",
    "sku": "OT1091ATP01",
    "name": "RJ45 Cat.6 Pass-Through Connector",
-   "category": "Perexodniklər",
+   "category": "Şəbəkə Kabelləri (Patch Cord)",
    "price": 9,
    "images": [
     "data/img/p71-7zw4j.jpg"
