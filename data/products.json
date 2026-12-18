@@ -11,18 +11,6 @@
  ],
  "products": [
   {
-   "id": "pmxmh6cdswg",
-   "sku": "V1132A01",
-   "name": "4K HDMI Splitter 1 In 8 Out",
-   "category": "USB Hub və Docking",
-   "price": 0.01,
-   "images": [
-    "data/img/pmxmh6cdswg-qskcj.jpg"
-   ],
-   "description": "",
-   "officialUrl": ""
-  },
-  {
    "id": "pmxmh4dj5nq",
    "sku": "C11091AGY01",
    "name": "Ultra Stream 8K HDMI Extension Cable",
@@ -39,7 +27,7 @@
    "sku": "S1242AGY01",
    "name": "SolidForce Reefer TurboCool USB4 40Gbps M.2 SSD Enclosure with Cooling Fan",
    "category": "External Box",
-   "price": 0.01,
+   "price": 190,
    "images": [
     "data/img/pmxmh0l4ge5-lvdsd.jpg"
    ],
